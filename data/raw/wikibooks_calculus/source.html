@@ -1,0 +1,868 @@
+<!DOCTYPE html>
+<html class="client-nojs vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-not-available" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Calculus - Wikibooks, open books for an open world</title>
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-1 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-not-available";var cookie=document.cookie.match(/(?:^|; )enwikibooksmwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"e4500ee1-c003-45dc-971b-ceb9e30a7cae","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Calculus","wgTitle":"Calculus","wgCurRevisionId":4443818,"wgRevisionId":4443818,"wgArticleId":575,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Books to be merged","Books with print version","Books with PDF version","Alphabetical/C","Subject:Calculus","Books with book name as subject","Subject:Calculus/all books","Subject:Pure mathematics/all books","Subject:Mathematics/all books","Subject:Books by subject/all books","Subject:K-12 mathematics","Subject:K-12 mathematics/all books","Subject:University level mathematics books","Subject:University level mathematics books/all books","Book:Wikibooks Stacks/Books","Shelf:Calculus/all books","Department:Mathematics/all books","Shelf:Pure mathematics/all books","Shelf:K-12 mathematics/all books","Shelf:University level mathematics books/all books","Subject:Mathematical analysis","Subject:Mathematical analysis/all books","Books nearing completion","Books by completion status/all books","Book:Calculus","Shelf:Calculus","Shelf:K-12 mathematics","Shelf:University level mathematics books"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Calculus","wgRelevantArticleId":575,"wgTempUserName":null,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgNoticeProject":"wikibooks","wgFlaggedRevsParams":{"tags":{"value":{"levels":3}}},"wgStableRevisionId":4443818,"wgConfirmEditCaptchaNeededForGenericEdit":false,"wgMediaViewerOnClick":true,"wgMediaViewerEnabledByDefault":true,"wgVisualEditor":{"pageLanguageCode":"en","pageLanguageDir":"ltr","pageVariantFallbacks":"en"},"wgMFDisplayWikibaseDescriptions":{"search":true,"watchlist":true,"tagline":false,"nearby":true},"wgWMESchemaEditAttemptStepOversample":false,"wgWMEPageLength":2000,"wgWMEPageLengthBucket":2,"wgEditSubmitButtonLabelPublish":true,"wgVisualEditorPageIsDisambiguation":false,"wgULSPosition":"interlanguage","wgULSisCompactLinksEnabled":false,"wgVector2022LanguageInHeader":true,"wgULSisLanguageSelectorEmpty":false,"wgWikibaseItemId":"Q149972","wgCheckUserClientHintsHeadersJsApi":["brands","architecture","bitness","fullVersionList","mobile","model","platform","platformVersion"],"wgMetricsPlatformUserExperiments":{"active_experiments":[],"overrides":[],"enrolled":[],"assigned":[],"subject_ids":[],"sampling_units":[],"coordinator":[]},"wgSiteNoticeId":"2.24"};
+RLSTATE={"ext.globalCssJs.user.styles":"ready","site.styles":"ready","user.styles":"ready","ext.globalCssJs.user":"ready","user":"ready","user.options":"loading","ext.inputBox.styles":"ready","ext.wikimediamessages.styles":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","ext.flaggedRevs.basic":"ready","mediawiki.codex.messagebox.styles":"ready","ext.visualEditor.desktopArticleTarget.noscript":"ready","ext.uls.interlanguage":"ready","wikibase.client.init":"ready","ext.dismissableSiteNotice.styles":"ready"};RLPAGEMODULES=["mediawiki.page.media","site","mediawiki.page.ready","skins.vector.js","ext.centralNotice.geoIP","ext.centralNotice.startUp","ext.flaggedRevs.advanced","ext.gadget.wikidialog","ext.gadget.commons-file","ext.urlShortener.toolbar","ext.centralauth.centralautologin","mmv.bootstrap","ext.visualEditor.desktopArticleTarget.init","ext.echo.centralauth","ext.eventLogging","ext.wikimediaEvents","ext.navigationTiming","ext.uls.interface","wikibase.client.vector-2022","wikibase.databox.fromWikidata","ext.checkUser.clientHints","ext.xLab","ext.dismissableSiteNotice"];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=ext.dismissableSiteNotice.styles%7Cext.flaggedRevs.basic%7Cext.inputBox.styles%7Cext.uls.interlanguage%7Cext.visualEditor.desktopArticleTarget.noscript%7Cext.wikimediamessages.styles%7Cmediawiki.codex.messagebox.styles%7Cskins.vector.icons%2Cstyles%7Cskins.vector.search.codex.styles%7Cwikibase.client.init&amp;only=styles&amp;skin=vector-2022">
+<script async="" src="/w/load.php?lang=en&amp;modules=startup&amp;only=scripts&amp;raw=1&amp;skin=vector-2022"></script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<link rel="stylesheet" href="/w/load.php?lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector-2022">
+<meta name="generator" content="MediaWiki 1.46.0-wmf.10">
+<meta name="referrer" content="origin">
+<meta name="referrer" content="origin-when-cross-origin">
+<meta name="robots" content="max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=1120">
+<meta property="og:title" content="Calculus - Wikibooks, open books for an open world">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="//upload.wikimedia.org">
+<link rel="alternate" type="application/x-wiki" title="Edit" href="/w/index.php?title=Calculus&amp;action=edit">
+<link rel="icon" href="/static/favicon/wikibooks.ico">
+<link rel="search" type="application/opensearchdescription+xml" href="/w/rest.php/v1/search" title="Wikibooks (en)">
+<link rel="EditURI" type="application/rsd+xml" href="//en.wikibooks.org/w/api.php?action=rsd">
+<link rel="canonical" href="https://en.wikibooks.org/wiki/Calculus">
+<link rel="license" href="https://creativecommons.org/licenses/by-sa/4.0/deed.en">
+<link rel="alternate" type="application/atom+xml" title="Wikibooks Atom feed" href="/w/index.php?title=Special:RecentChanges&amp;feed=atom">
+<link rel="dns-prefetch" href="//meta.wikimedia.org" />
+<link rel="dns-prefetch" href="auth.wikimedia.org">
+</head>
+<body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Calculus rootpage-Calculus skin-vector-2022 action-view">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">Jump to content</a>
+<div class="vector-header-container">
+	<header class="vector-header mw-header no-font-mode-scale">
+		<div class="vector-header-start">
+			<nav class="vector-main-menu-landmark" aria-label="Site">
+				
+<div id="vector-main-menu-dropdown" class="vector-dropdown vector-main-menu-dropdown vector-button-flush-left vector-button-flush-right"  title="Main menu" >
+	<input type="checkbox" id="vector-main-menu-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-main-menu-dropdown" class="vector-dropdown-checkbox "  aria-label="Main menu"  >
+	<label id="vector-main-menu-dropdown-label" for="vector-main-menu-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-menu mw-ui-icon-wikimedia-menu"></span>
+
+<span class="vector-dropdown-label-text">Main menu</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+				<div id="vector-main-menu-unpinned-container" class="vector-unpinned-container">
+		
+<div id="vector-main-menu" class="vector-main-menu vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-main-menu-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="main-menu-pinned"
+	data-pinnable-element-id="vector-main-menu"
+	data-pinned-container-id="vector-main-menu-pinned-container"
+	data-unpinned-container-id="vector-main-menu-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Main menu</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-main-menu.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-main-menu.unpin">hide</button>
+</div>
+
+	
+<div id="p-navigation" class="vector-menu mw-portlet mw-portlet-navigation"  >
+	<div class="vector-menu-heading">
+		Navigation
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-mainpage" class="mw-list-item"><a href="/wiki/Main_Page" title="Visit the main page [z]" accesskey="z"><span>Main Page</span></a></li><li id="n-help" class="mw-list-item"><a href="/wiki/Help:Contents" title="Find help on how to use and edit Wikibooks"><span>Help</span></a></li><li id="n-Browse" class="mw-list-item"><a href="/wiki/Wikibooks:Card_Catalog_Office" title="Check out what Wikibooks has to offer"><span>Browse</span></a></li><li id="n-Cookbook" class="mw-list-item"><a href="/wiki/Cookbook:Table_of_Contents" title="Learn recipes from around the world"><span>Cookbook</span></a></li><li id="n-Wikijunior" class="mw-list-item"><a href="/wiki/Wikijunior" title="Books for children"><span>Wikijunior</span></a></li><li id="n-Featured-books" class="mw-list-item"><a href="/wiki/Wikibooks:Featured_books" title="The best of Wikibooks"><span>Featured books</span></a></li><li id="n-recentchanges" class="mw-list-item"><a href="/wiki/Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r"><span>Recent changes</span></a></li><li id="n-specialpages" class="mw-list-item"><a href="/wiki/Special:SpecialPages"><span>Special pages</span></a></li><li id="n-randomrootpage" class="mw-list-item"><a href="/wiki/Special:RandomInCategory/Book:Wikibooks_Stacks/Books"><span>Random book</span></a></li><li id="n-Using-Wikibooks" class="mw-list-item"><a href="/wiki/Using_Wikibooks"><span>Using Wikibooks</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-community" class="vector-menu mw-portlet mw-portlet-community"  >
+	<div class="vector-menu-heading">
+		Community
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-Reading-room-forum" class="mw-list-item"><a href="/wiki/Wikibooks:Reading_room"><span>Reading room forum</span></a></li><li id="n-portal" class="mw-list-item"><a href="/wiki/Wikibooks:Community_Portal" title="Find your way around the Wikibooks community"><span>Community portal</span></a></li><li id="n-maintenance" class="mw-list-item"><a href="/wiki/Wikibooks:Maintenance" title="Frequent tasks that you can help with"><span>Help out!</span></a></li><li id="n-Policies-and-guidelines" class="mw-list-item"><a href="/wiki/Wikibooks:Policies_and_guidelines" title="Pages detailing important rules and procedures"><span>Policies and guidelines</span></a></li><li id="n-contact" class="mw-list-item"><a href="/wiki/Wikibooks:Contact_us" title="Alternative methods of communication"><span>Contact us</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+				</div>
+
+	</div>
+</div>
+
+		</nav>
+			
+<a href="/wiki/Main_Page" class="mw-logo">
+	<img class="mw-logo-icon" src="/static/images/icons/wikibooks.svg" alt="" aria-hidden="true" height="50" width="50">
+	<span class="mw-logo-container skin-invert">
+		<img class="mw-logo-wordmark" alt="Wikibooks" src="/static/images/mobile/copyright/wikibooks-wordmark-vi.svg" style="width: 7.5em; height: 0.9375em;">
+		<img class="mw-logo-tagline" alt="The Free Textbook Project" src="/static/images/mobile/copyright/wikibooks-tagline-en.svg" width="120" height="10" style="width: 7.5em; height: 0.625em;">
+	</span>
+</a>
+
+		</div>
+		<div class="vector-header-end">
+			
+<div id="p-search" role="search" class="vector-search-box-vue  vector-search-box-collapses vector-search-box-show-thumbnail vector-search-box-auto-expand-width vector-search-box">
+	<a href="/wiki/Special:Search" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only search-toggle" title="Search Wikibooks [f]" accesskey="f"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search"></span>
+
+<span>Search</span>
+	</a>
+	<div class="vector-typeahead-search-container">
+		<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+			<form action="/w/index.php" id="searchform" class="cdx-search-input cdx-search-input--has-end-button">
+				<div id="simpleSearch" class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+					<div class="cdx-text-input cdx-text-input--has-start-icon">
+						<input
+							class="cdx-text-input__input mw-searchInput" autocomplete="off"
+							 type="search" name="search" placeholder="Search Wikibooks" aria-label="Search Wikibooks" autocapitalize="sentences" spellcheck="false" title="Search Wikibooks [f]" accesskey="f" id="searchInput"
+							>
+						<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+					</div>
+					<input type="hidden" name="title" value="Special:Search">
+				</div>
+				<button class="cdx-button cdx-search-input__end-button">Search</button>
+			</form>
+		</div>
+	</div>
+</div>
+
+			<nav class="vector-user-links vector-user-links-wide" aria-label="Personal tools">
+	<div class="vector-user-links-main">
+	
+<div id="p-vector-user-menu-preferences" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-userpage" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	<nav class="vector-appearance-landmark" aria-label="Appearance">
+		
+<div id="vector-appearance-dropdown" class="vector-dropdown "  title="Change the appearance of the page&#039;s font size, width, and color" >
+	<input type="checkbox" id="vector-appearance-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-appearance-dropdown" class="vector-dropdown-checkbox "  aria-label="Appearance"  >
+	<label id="vector-appearance-dropdown-label" for="vector-appearance-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-appearance mw-ui-icon-wikimedia-appearance"></span>
+
+<span class="vector-dropdown-label-text">Appearance</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+			<div id="vector-appearance-unpinned-container" class="vector-unpinned-container">
+				
+			</div>
+		
+	</div>
+</div>
+
+	</nav>
+	
+<div id="p-vector-user-menu-notifications" class="vector-menu mw-portlet emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+	
+<div id="p-vector-user-menu-overflow" class="vector-menu mw-portlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			<li id="pt-sitesupport-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw-interface  href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikibooks.org&amp;uselang=en" class=""><span>Donations</span></a>
+</li>
+<li id="pt-createaccount-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw-interface  href="/w/index.php?title=Special:CreateAccount&amp;returnto=Calculus" title="You are encouraged to create an account and log in; however, it is not mandatory" class=""><span>Create account</span></a>
+</li>
+<li id="pt-login-2" class="user-links-collapsible-item mw-list-item user-links-collapsible-item"><a data-mw-interface  href="/w/index.php?title=Special:UserLogin&amp;returnto=Calculus" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o" class=""><span>Log in</span></a>
+</li>
+
+			
+		</ul>
+		
+	</div>
+</div>
+
+	</div>
+	
+<div id="vector-user-links-dropdown" class="vector-dropdown vector-user-menu vector-button-flush-right vector-user-menu-logged-out user-links-collapsible-item"  title="More options" >
+	<input type="checkbox" id="vector-user-links-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-user-links-dropdown" class="vector-dropdown-checkbox "  aria-label="Personal tools"  >
+	<label id="vector-user-links-dropdown-label" for="vector-user-links-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only " aria-hidden="true"  ><span class="vector-icon mw-ui-icon-ellipsis mw-ui-icon-wikimedia-ellipsis"></span>
+
+<span class="vector-dropdown-label-text">Personal tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+		
+<div id="p-personal" class="vector-menu mw-portlet mw-portlet-personal user-links-collapsible-item"  title="User menu" >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="pt-sitesupport" class="user-links-collapsible-item mw-list-item"><a href="https://donate.wikimedia.org/?wmf_source=donate&amp;wmf_medium=sidebar&amp;wmf_campaign=en.wikibooks.org&amp;uselang=en"><span>Donations</span></a></li><li id="pt-createaccount" class="user-links-collapsible-item mw-list-item"><a href="/w/index.php?title=Special:CreateAccount&amp;returnto=Calculus" title="You are encouraged to create an account and log in; however, it is not mandatory"><span class="vector-icon mw-ui-icon-userAdd mw-ui-icon-wikimedia-userAdd"></span> <span>Create account</span></a></li><li id="pt-login" class="user-links-collapsible-item mw-list-item"><a href="/w/index.php?title=Special:UserLogin&amp;returnto=Calculus" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o"><span class="vector-icon mw-ui-icon-logIn mw-ui-icon-wikimedia-logIn"></span> <span>Log in</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+	
+	</div>
+</div>
+
+</nav>
+
+		</div>
+	</header>
+</div>
+<div class="mw-page-container">
+	<div class="mw-page-container-inner">
+		<div class="vector-sitenotice-container">
+			<div id="siteNotice"><div id="mw-dismissablenotice-anonplace"></div><script>(function(){var node=document.getElementById("mw-dismissablenotice-anonplace");if(node){node.outerHTML="\u003Cdiv class=\"mw-dismissable-notice\"\u003E\u003Cdiv class=\"mw-dismissable-notice-close\"\u003E[\u003Ca tabindex=\"0\" role=\"button\"\u003Edismiss\u003C/a\u003E]\u003C/div\u003E\u003Cdiv class=\"mw-dismissable-notice-body\"\u003E\u003C!-- CentralNotice --\u003E\u003Cdiv id=\"localNotice\" data-nosnippet=\"\"\u003E\u003Cdiv class=\"anonnotice\" lang=\"en\" dir=\"ltr\"\u003E\u003Cp\u003E-\n\u003C/p\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E\u003C/div\u003E";}}());</script></div>
+		</div>
+		<div class="vector-column-start">
+			<div class="vector-main-menu-container">
+		<div id="mw-navigation">
+			<nav id="mw-panel" class="vector-main-menu-landmark" aria-label="Site">
+				<div id="vector-main-menu-pinned-container" class="vector-pinned-container">
+				
+				</div>
+		</nav>
+		</div>
+	</div>
+</div>
+		<div class="mw-content-container">
+			<main id="content" class="mw-body">
+				<header class="mw-body-header vector-page-titlebar no-font-mode-scale">
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Calculus</span></h1>
+							
+<div id="p-lang-btn" class="vector-dropdown mw-portlet mw-portlet-lang"  >
+	<input type="checkbox" id="p-lang-btn-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-p-lang-btn" class="vector-dropdown-checkbox mw-interlanguage-selector" aria-label="Go to an article in another language. Available in 9 languages"   >
+	<label id="p-lang-btn-label" for="p-lang-btn-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive mw-portlet-lang-heading-9" aria-hidden="true"  ><span class="vector-icon mw-ui-icon-language-progressive mw-ui-icon-wikimedia-language-progressive"></span>
+
+<span class="vector-dropdown-label-text">9 languages</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+		<div class="vector-menu-content">
+			
+			<ul class="vector-menu-content-list">
+				
+				<li class="interlanguage-link interwiki-de mw-list-item"><a href="https://de.wikibooks.org/wiki/Mathematik:_Analysis" title="Mathematik: Analysis – German" lang="de" hreflang="de" data-title="Mathematik: Analysis" data-language-autonym="Deutsch" data-language-local-name="German" class="interlanguage-link-target"><span>Deutsch</span></a></li><li class="interlanguage-link interwiki-es mw-list-item"><a href="https://es.wikibooks.org/wiki/C%C3%A1lculo_en_una_variable" title="Cálculo en una variable – Spanish" lang="es" hreflang="es" data-title="Cálculo en una variable" data-language-autonym="Español" data-language-local-name="Spanish" class="interlanguage-link-target"><span>Español</span></a></li><li class="interlanguage-link interwiki-fr mw-list-item"><a href="https://fr.wikibooks.org/wiki/Calcul_diff%C3%A9rentiel_et_int%C3%A9gral_pour_d%C3%A9butants" title="Calcul différentiel et intégral pour débutants – French" lang="fr" hreflang="fr" data-title="Calcul différentiel et intégral pour débutants" data-language-autonym="Français" data-language-local-name="French" class="interlanguage-link-target"><span>Français</span></a></li><li class="interlanguage-link interwiki-he mw-list-item"><a href="https://he.wikibooks.org/wiki/%D7%97%D7%A9%D7%91%D7%95%D7%9F_%D7%90%D7%99%D7%A0%D7%A4%D7%99%D7%A0%D7%99%D7%98%D7%A1%D7%99%D7%9E%D7%9C%D7%99" title="חשבון אינפיניטסימלי – Hebrew" lang="he" hreflang="he" data-title="חשבון אינפיניטסימלי" data-language-autonym="עברית" data-language-local-name="Hebrew" class="interlanguage-link-target"><span>עברית</span></a></li><li class="interlanguage-link interwiki-id mw-list-item"><a href="https://id.wikibooks.org/wiki/Kalkulus" title="Kalkulus – Indonesian" lang="id" hreflang="id" data-title="Kalkulus" data-language-autonym="Bahasa Indonesia" data-language-local-name="Indonesian" class="interlanguage-link-target"><span>Bahasa Indonesia</span></a></li><li class="interlanguage-link interwiki-ja mw-list-item"><a href="https://ja.wikibooks.org/wiki/%E8%A7%A3%E6%9E%90%E5%AD%A6%E5%9F%BA%E7%A4%8E" title="解析学基礎 – Japanese" lang="ja" hreflang="ja" data-title="解析学基礎" data-language-autonym="日本語" data-language-local-name="Japanese" class="interlanguage-link-target"><span>日本語</span></a></li><li class="interlanguage-link interwiki-ko mw-list-item"><a href="https://ko.wikibooks.org/wiki/%EB%AF%B8%EC%A0%81%EB%B6%84%ED%95%99" title="미적분학 – Korean" lang="ko" hreflang="ko" data-title="미적분학" data-language-autonym="한국어" data-language-local-name="Korean" class="interlanguage-link-target"><span>한국어</span></a></li><li class="interlanguage-link interwiki-pt mw-list-item"><a href="https://pt.wikibooks.org/wiki/C%C3%A1lculo_(Volume_1)" title="Cálculo (Volume 1) – Portuguese" lang="pt" hreflang="pt" data-title="Cálculo (Volume 1)" data-language-autonym="Português" data-language-local-name="Portuguese" class="interlanguage-link-target"><span>Português</span></a></li><li class="interlanguage-link interwiki-zh mw-list-item"><a href="https://zh.wikibooks.org/wiki/%E5%BE%AE%E7%A7%AF%E5%88%86%E5%AD%A6" title="微积分学 – Chinese" lang="zh" hreflang="zh" data-title="微积分学" data-language-autonym="中文" data-language-local-name="Chinese" class="interlanguage-link-target"><span>中文</span></a></li>
+			</ul>
+			<div class="after-portlet after-portlet-lang"><span class="wb-langlinks-edit wb-langlinks-link"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q149972#sitelinks-wikibooks" title="Edit interlanguage links" class="wbc-editpage">Edit links</a></span></div>
+		</div>
+
+	</div>
+</div>
+</header>
+				<div class="vector-page-toolbar vector-feature-custom-font-size-clientpref--excluded">
+					<div class="vector-page-toolbar-container">
+						<div id="left-navigation">
+							<nav aria-label="Namespaces">
+								
+<div id="p-associated-pages" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-associated-pages"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-nstab-main" class="selected vector-tab-noicon mw-list-item"><a href="/wiki/Calculus" title="View the content page [c]" accesskey="c"><span>Book</span></a></li><li id="ca-talk" class="vector-tab-noicon mw-list-item"><a href="/wiki/Talk:Calculus" rel="discussion" title="Discussion about the content page [t]" accesskey="t"><span>Discussion</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+								
+<div id="vector-variants-dropdown" class="vector-dropdown emptyPortlet"  >
+	<input type="checkbox" id="vector-variants-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-variants-dropdown" class="vector-dropdown-checkbox " aria-label="Change language variant"   >
+	<label id="vector-variants-dropdown-label" for="vector-variants-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">English</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+					
+<div id="p-variants" class="vector-menu mw-portlet mw-portlet-variants emptyPortlet"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			
+		</ul>
+		
+	</div>
+</div>
+
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+						<div id="right-navigation" class="vector-collapsible">
+							<nav aria-label="Views">
+								
+<div id="p-views" class="vector-menu vector-menu-tabs mw-portlet mw-portlet-views"  >
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-view" class="selected vector-tab-noicon mw-list-item"><a href="/wiki/Calculus"><span>Read</span></a></li><li id="ca-ve-edit" class="vector-tab-noicon mw-list-item"><a href="/w/index.php?title=Calculus&amp;veaction=edit" title="Edit this page [v]" accesskey="v"><span>Edit</span></a></li><li id="ca-edit" class="collapsible vector-tab-noicon mw-list-item"><a href="/w/index.php?title=Calculus&amp;action=edit" title="Edit the source code of this page [e]" accesskey="e"><span>Edit source</span></a></li><li id="ca-history" class="vector-tab-noicon mw-list-item"><a href="/w/index.php?title=Calculus&amp;action=history" title="Past revisions of this page [h]" accesskey="h"><span>View history</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+							</nav>
+				
+							<nav class="vector-page-tools-landmark" aria-label="Page tools">
+								
+<div id="vector-page-tools-dropdown" class="vector-dropdown vector-page-tools-dropdown"  >
+	<input type="checkbox" id="vector-page-tools-dropdown-checkbox" role="button" aria-haspopup="true" data-event-name="ui.dropdown-vector-page-tools-dropdown" class="vector-dropdown-checkbox "  aria-label="Tools"  >
+	<label id="vector-page-tools-dropdown-label" for="vector-page-tools-dropdown-checkbox" class="vector-dropdown-label cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet" aria-hidden="true"  ><span class="vector-dropdown-label-text">Tools</span>
+	</label>
+	<div class="vector-dropdown-content">
+
+
+									<div id="vector-page-tools-unpinned-container" class="vector-unpinned-container">
+						
+<div id="vector-page-tools" class="vector-page-tools vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-page-tools-pinnable-header vector-pinnable-header-unpinned"
+	data-feature-name="page-tools-pinned"
+	data-pinnable-element-id="vector-page-tools"
+	data-pinned-container-id="vector-page-tools-pinned-container"
+	data-unpinned-container-id="vector-page-tools-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Tools</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-page-tools.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-page-tools.unpin">hide</button>
+</div>
+
+	
+<div id="p-cactions" class="vector-menu mw-portlet mw-portlet-cactions emptyPortlet vector-has-collapsible-items"  title="More options" >
+	<div class="vector-menu-heading">
+		Actions
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="ca-more-view" class="selected vector-more-collapsible-item mw-list-item"><a href="/wiki/Calculus"><span>Read</span></a></li><li id="ca-more-ve-edit" class="vector-more-collapsible-item mw-list-item"><a href="/w/index.php?title=Calculus&amp;veaction=edit" title="Edit this page [v]" accesskey="v"><span>Edit</span></a></li><li id="ca-more-edit" class="collapsible vector-more-collapsible-item mw-list-item"><a href="/w/index.php?title=Calculus&amp;action=edit" title="Edit the source code of this page [e]" accesskey="e"><span>Edit source</span></a></li><li id="ca-more-history" class="vector-more-collapsible-item mw-list-item"><a href="/w/index.php?title=Calculus&amp;action=history"><span>View history</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-tb" class="vector-menu mw-portlet mw-portlet-tb"  >
+	<div class="vector-menu-heading">
+		General
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="t-whatlinkshere" class="mw-list-item"><a href="/wiki/Special:WhatLinksHere/Calculus" title="A list of all wiki pages that link here [j]" accesskey="j"><span>What links here</span></a></li><li id="t-recentchangeslinked" class="mw-list-item"><a href="/wiki/Special:RecentChangesLinked/Calculus" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k"><span>Related changes</span></a></li><li id="t-upload" class="mw-list-item"><a href="//commons.wikimedia.org/wiki/Special:UploadWizard?uselang=en" title="Upload files [u]" accesskey="u"><span>Upload file</span></a></li><li id="t-permalink" class="mw-list-item"><a href="/w/index.php?title=Calculus&amp;oldid=4443818" title="Permanent link to this revision of this page"><span>Permanent link</span></a></li><li id="t-info" class="mw-list-item"><a href="/w/index.php?title=Calculus&amp;action=info" title="More information about this page"><span>Page information</span></a></li><li id="t-cite" class="mw-list-item"><a href="/w/index.php?title=Special:CiteThisPage&amp;page=Calculus&amp;id=4443818&amp;wpFormIdentifier=titleform" title="Information on how to cite this page"><span>Cite this page</span></a></li><li id="t-urlshortener" class="mw-list-item"><a href="/w/index.php?title=Special:UrlShortener&amp;url=https%3A%2F%2Fen.wikibooks.org%2Fwiki%2FCalculus"><span>Get shortened URL</span></a></li><li id="t-urlshortener-qrcode" class="mw-list-item"><a href="/w/index.php?title=Special:QrCode&amp;url=https%3A%2F%2Fen.wikibooks.org%2Fwiki%2FCalculus"><span>Download QR code</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-sister_projects" class="vector-menu mw-portlet mw-portlet-sister_projects"  >
+	<div class="vector-menu-heading">
+		Sister projects
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="n-Wikipedia" class="mw-list-item"><a href="https://en.wikipedia.org/wiki/Main_Page"><span>Wikipedia</span></a></li><li id="n-Wikiversity" class="mw-list-item"><a href="https://en.wikiversity.org/wiki/Wikiversity:Main_Page"><span>Wikiversity</span></a></li><li id="n-Wiktionary" class="mw-list-item"><a href="https://en.wiktionary.org/wiki/Wiktionary:Main_Page"><span>Wiktionary</span></a></li><li id="n-Wikiquote" class="mw-list-item"><a href="https://en.wikiquote.org/wiki/Main_Page"><span>Wikiquote</span></a></li><li id="n-Wikisource" class="mw-list-item"><a href="https://en.wikisource.org/wiki/Main_Page"><span>Wikisource</span></a></li><li id="n-Wikinews" class="mw-list-item"><a href="https://en.wikinews.org/wiki/Main_Page"><span>Wikinews</span></a></li><li id="n-Wikivoyage" class="mw-list-item"><a href="https://en.wikivoyage.org/wiki/Main_Page"><span>Wikivoyage</span></a></li><li id="n-Commons" class="mw-list-item"><a href="https://commons.wikimedia.org/wiki/Main_Page"><span>Commons</span></a></li><li id="n-Wikidata" class="mw-list-item"><a href="https://www.wikidata.org/wiki/Wikidata:Main_Page"><span>Wikidata</span></a></li><li id="n-MediaWiki" class="mw-list-item"><a href="https://www.mediawiki.org/wiki/Main_Page"><span>MediaWiki</span></a></li><li id="n-Meta-Wiki" class="mw-list-item"><a href="https://meta.wikimedia.org/wiki/Main_Page"><span>Meta-Wiki</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-coll-print_export" class="vector-menu mw-portlet mw-portlet-coll-print_export"  >
+	<div class="vector-menu-heading">
+		Print/export
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li id="coll-create_a_book" class="mw-list-item"><a href="/w/index.php?title=Special:Book&amp;bookcmd=book_creator&amp;referer=Calculus"><span>Create a collection</span></a></li><li id="coll-download-as-rl" class="mw-list-item"><a href="/w/index.php?title=Special:DownloadAsPdf&amp;page=Calculus&amp;action=show-download-screen"><span>Download as PDF</span></a></li><li id="t-print" class="mw-list-item"><a href="/w/index.php?title=Calculus&amp;printable=yes" title="Printable version of this page [p]" accesskey="p"><span>Printable version</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+<div id="p-wikibase-otherprojects" class="vector-menu mw-portlet mw-portlet-wikibase-otherprojects"  >
+	<div class="vector-menu-heading">
+		In other projects
+	</div>
+	<div class="vector-menu-content">
+		
+		<ul class="vector-menu-content-list">
+			
+			<li class="wb-otherproject-link wb-otherproject-commons mw-list-item"><a href="https://commons.wikimedia.org/wiki/Category:Calculus" hreflang="en"><span>Wikimedia Commons</span></a></li><li class="wb-otherproject-link wb-otherproject-wikipedia mw-list-item"><a href="https://en.wikipedia.org/wiki/Calculus" hreflang="en"><span>Wikipedia</span></a></li><li class="wb-otherproject-link wb-otherproject-wikiquote mw-list-item"><a href="https://en.wikiquote.org/wiki/Calculus" hreflang="en"><span>Wikiquote</span></a></li><li class="wb-otherproject-link wb-otherproject-wikiversity mw-list-item"><a href="https://en.wikiversity.org/wiki/Calculus" hreflang="en"><span>Wikiversity</span></a></li><li id="t-wikibase" class="wb-otherproject-link wb-otherproject-wikibase-dataitem mw-list-item"><a href="https://www.wikidata.org/wiki/Special:EntityPage/Q149972" title="Link to connected data repository item [g]" accesskey="g"><span>Wikidata item</span></a></li>
+		</ul>
+		
+	</div>
+</div>
+
+</div>
+
+									</div>
+				
+	</div>
+</div>
+
+							</nav>
+						</div>
+					</div>
+				</div>
+				<div class="vector-column-end no-font-mode-scale">
+					<div class="vector-sticky-pinned-container">
+						<nav class="vector-page-tools-landmark" aria-label="Page tools">
+							<div id="vector-page-tools-pinned-container" class="vector-pinned-container">
+				
+							</div>
+		</nav>
+						<nav class="vector-appearance-landmark" aria-label="Appearance">
+							<div id="vector-appearance-pinned-container" class="vector-pinned-container">
+				<div id="vector-appearance" class="vector-appearance vector-pinnable-element">
+	<div
+	class="vector-pinnable-header vector-appearance-pinnable-header vector-pinnable-header-pinned"
+	data-feature-name="appearance-pinned"
+	data-pinnable-element-id="vector-appearance"
+	data-pinned-container-id="vector-appearance-pinned-container"
+	data-unpinned-container-id="vector-appearance-unpinned-container"
+>
+	<div class="vector-pinnable-header-label">Appearance</div>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-pin-button" data-event-name="pinnable-header.vector-appearance.pin">move to sidebar</button>
+	<button class="vector-pinnable-header-toggle-button vector-pinnable-header-unpin-button" data-event-name="pinnable-header.vector-appearance.unpin">hide</button>
+</div>
+
+
+</div>
+
+							</div>
+		</nav>
+					</div>
+				</div>
+				<div id="bodyContent" class="vector-body" aria-labelledby="firstHeading" data-mw-ve-target-container>
+					<div class="vector-body-before-content">
+							<div class="mw-indicators">
+		<div id="mw-indicator-status" class="mw-indicator"><div class="mw-parser-output"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed"><img alt="75% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/40px-75_percent.svg.png" decoding="async" width="24" height="24" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/60px-75_percent.svg.png 2x" data-file-width="9" data-file-height="9" /></a></span></div></div>
+		</div>
+
+						<div id="siteSub" class="noprint">From Wikibooks, open books for an open world</div>
+					</div>
+					<div id="contentSub"><div id="mw-content-subtitle"></div></div>
+					
+					
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div style="text-align:center; margin-top:2em;">Welcome to the Wikibook of
+<div style="font-size:4em;margin:.5em"><b>Calculus</b></div>
+</div>
+<div style="clear: both;"></div>
+<style data-mw-deduplicate="TemplateStyles:r4525831">.mw-parser-output .ambox{border:1px solid #a2a9b1;border-left:10px solid #36c;background-color:#fbfbfb;box-sizing:border-box}.mw-parser-output .ambox+link+.ambox,.mw-parser-output .ambox+link+style+.ambox,.mw-parser-output .ambox+link+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+style+.ambox,.mw-parser-output .ambox+.mw-empty-elt+link+link+.ambox{margin-top:-1px}html body.mediawiki .mw-parser-output .ambox.mbox-small-left{margin:4px 1em 4px 0;overflow:hidden;width:238px;border-collapse:collapse;font-size:88%;line-height:1.25em}.mw-parser-output .ambox-speedy{border-left:10px solid #b32424;background-color:#fee7e6}.mw-parser-output .ambox-delete{border-left:10px solid #b32424}.mw-parser-output .ambox-content{border-left:10px solid #f28500}.mw-parser-output .ambox-style{border-left:10px solid #fc3}.mw-parser-output .ambox-move{border-left:10px solid #9932cc}.mw-parser-output .ambox-protection{border-left:10px solid #a2a9b1}.mw-parser-output .ambox .mbox-text{border:none;padding:0.25em 0.5em;width:100%}.mw-parser-output .ambox .mbox-image{border:none;padding:2px 0 2px 0.5em;text-align:center}.mw-parser-output .ambox .mbox-imageright{border:none;padding:2px 0.5em 2px 0;text-align:center}.mw-parser-output .ambox .mbox-empty-cell{border:none;padding:0;width:1px}.mw-parser-output .ambox .mbox-image-div{width:52px}html.client-js body.skin-minerva .mw-parser-output .mbox-text-span{margin-left:23px!important}@media(min-width:720px){.mw-parser-output .ambox{margin:0 10%}}</style><table class="plainlinks metadata ambox ambox-move" role="presentation"><tbody><tr><td class="mbox-image"><div class="mbox-image-div"><span typeof="mw:File"><span><img alt="" src="//upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Mergefrom.svg/60px-Mergefrom.svg.png" decoding="async" width="50" height="20" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Mergefrom.svg/120px-Mergefrom.svg.png 1.5x" data-file-width="50" data-file-height="20" /></span></span></div></td><td class="mbox-text"><div class="mbox-text-span"><b>A Wikibookian suggests that <i><a href="/wiki/Calculus_Course" title="Calculus Course">Calculus Course</a></i> be <a href="/wiki/Help:Pages#Merging" title="Help:Pages">merged</a> into this book.</b><br /><small>Discuss whether or not this merger should happen on the <a href="/wiki/Talk:Calculus" title="Talk:Calculus">discussion page</a>.</small></div></td></tr></tbody></table> 
+<style data-mw-deduplicate="TemplateStyles:r4597640">.mw-parser-output .mbox-side{width:250px;float:right;clear:right;margin:4px 0 4px 1em;margin-left:10px;background:var(--background-color-neutral-subtle,#f8f9fa);color:inherit;border:1px solid var(--border-color-base,#a2a9b1)}.mw-parser-output .mbox-side td{padding:0.5em;padding-left:0em}.mw-parser-output .messagebox.mbox-side{border-left-color:#1e90ff;border-left-width:10px}.mw-parser-output .messagebox.mbox-side-notice{border-left-color:#1e90ff}.mw-parser-output .messagebox.mbox-side-warning{border-left-color:#b22222}.mw-parser-output .messagebox.mbox-side-serious{border-left-color:#b22222}.mw-parser-output .messagebox.mbox-side-content{border-left-color:#f28500}.mw-parser-output .messagebox.mbox-side-style{border-left-color:#f4c430}.mw-parser-output .messagebox.mbox-side-merge{border-left-color:#9932cc}.mw-parser-output .messagebox.mbox-side-growth{border-left-color:#228b22}.mw-parser-output .messagebox.mbox-side-idea{border-left-color:yellow}.mw-parser-output .messagebox.mbox-side-query{border-left-color:#ffb734}.mw-parser-output .messagebox.mbox-side-move{border-left-color:#9932cc}</style><table class="plainlinks messagebox mbox-side mbox-side-growth" role="presentation"><tbody><tr><td class="mbox-image"><span typeof="mw:File"><span><img alt="" src="//upload.wikimedia.org/wikipedia/commons/thumb/2/23/Printer.svg/60px-Printer.svg.png" decoding="async" width="45" height="45" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/2/23/Printer.svg/120px-Printer.svg.png 1.5x" data-file-width="48" data-file-height="48" /></span></span></td><td class="mbox-text">A <i><b><a href="/wiki/Calculus/Print_version" title="Calculus/Print version">printable version</a></b></i> of Calculus is available. <small> (<a class="external text" href="https://en.wikibooks.org/w/index.php?title=Calculus/Print_version&amp;action=edit&amp;preload=Template%3APrint+version%2FPreload">edit it</a>)</small></td></tr></tbody></table>
+<link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r4597640" /><table class="plainlinks messagebox mbox-side mbox-side-growth" role="presentation"><tbody><tr><td class="mbox-image"><span typeof="mw:File"><span><img alt="" src="//upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Gnome-mime-application-pdf.svg/60px-Gnome-mime-application-pdf.svg.png" decoding="async" width="45" height="45" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Gnome-mime-application-pdf.svg/120px-Gnome-mime-application-pdf.svg.png 1.5x" data-file-width="64" data-file-height="64" /></span></span></td><td class="mbox-text">A <i><b><a href="//upload.wikimedia.org/wikipedia/commons/a/a3/Calculus.pdf" class="internal" title="Calculus.pdf">PDF version</a></b></i> is available. <small> (<a href="/wiki/File:Calculus.pdf" title="File:Calculus.pdf">info</a>)  </small></td></tr></tbody></table>
+<link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r4597640" /><table class="plainlinks messagebox mbox-side mbox-side-notice" role="presentation"><tbody><tr><td class="mbox-image"><span typeof="mw:File"><span><img alt="" src="//upload.wikimedia.org/wikipedia/commons/thumb/9/91/Wikiversity-logo.svg/60px-Wikiversity-logo.svg.png" decoding="async" width="45" height="36" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/9/91/Wikiversity-logo.svg/120px-Wikiversity-logo.svg.png 1.5x" data-file-width="1000" data-file-height="800" /></span></span></td><td class="mbox-text"><a href="https://en.wikiversity.org/wiki/" class="extiw" title="v:">Wikiversity</a> has learning materials about <i><b><a href="https://en.wikiversity.org/wiki/Special:Search/Calculus" class="extiw" title="v:Special:Search/Calculus">Calculus</a></b></i></td></tr></tbody></table>
+<link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r4597640" /><table class="plainlinks messagebox mbox-side mbox-side-notice" role="presentation"><tbody><tr><td class="mbox-image"><span typeof="mw:File"><span><img alt="" src="//upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Warning_icon_WikiBooks.svg/60px-Warning_icon_WikiBooks.svg.png" decoding="async" width="45" height="38" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/1/1f/Warning_icon_WikiBooks.svg/120px-Warning_icon_WikiBooks.svg.png 1.5x" data-file-width="600" data-file-height="500" /></span></span></td><td class="mbox-text">This book requires that you first read&#160;<b><a href="/wiki/Algebra" title="Algebra">Algebra</a></b>.</td></tr></tbody></table>
+<div class="noprint" style="float:right; clear:right; margin:0 0 1em 1em; width:250px;">
+<table>
+<tbody><tr>
+<td style="width:50px;">
+</td>
+<td style="width:385px;">
+<div class="mw-inputbox-centered" style=""><form name="searchbox" class="searchbox mw-inputbox-form inputbox-searchengine-not-set" action="/wiki/Special:Search"><div class="cdx-text-input"><input class="mw-inputbox-input mw-searchInput searchboxInput cdx-text-input__input" name="search" placeholder="" size="13" dir="ltr" /></div><input type="hidden" value="Calculus/" name="prefix" /><br /><input type="submit" name="fulltext" value="Search this book" class="cdx-button" /><input type="hidden" value="Search" name="fulltext" /></form></div>
+</td></tr></tbody></table>
+</div>
+<p>This wikibook aims to be a high quality <b><a href="https://en.wikipedia.org/wiki/Calculus" class="extiw" title="w:Calculus">calculus</a></b> textbook through which users can master the discipline. Standard topics such as <i>limits</i>, <i>differentiation</i> and <i>integration</i> are covered, as well as several others.  Please <a href="/wiki/Calculus/Contributing" title="Calculus/Contributing">contribute</a> wherever you feel the need. You can simply help by rating individual sections of the book that you feel were inappropriately rated!
+</p>
+<ul><li><a href="/wiki/Calculus/Introduction" title="Calculus/Introduction">Introduction</a></li>
+<li><a href="/wiki/Calculus/Contributing" title="Calculus/Contributing">Contributing</a></li>
+<li><a href="/wiki/Calculus/Resources" title="Calculus/Resources">Resources</a></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Precalculus"><a href="/wiki/Calculus/Precalculus" title="Calculus/Precalculus">Precalculus</a></h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Precalculus&amp;veaction=edit&amp;section=T-1" title="Edit section: Precalculus" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Precalculus&amp;action=edit&amp;section=T-1" title="Edit section&#039;s source code: Precalculus"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Algebra" title="Calculus/Algebra">1.1</a>  <a href="/wiki/Calculus/Algebra" title="Calculus/Algebra">Algebra</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed&#160; as of 24 October 2020"><img alt="75% developed&#160; as of 24 October 2020" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Functions" title="Calculus/Functions">1.2</a>  <a href="/wiki/Calculus/Functions" title="Calculus/Functions">Functions</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed&#160; as of 24 October 2020"><img alt="75% developed&#160; as of 24 October 2020" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Trigonometry" title="Calculus/Trigonometry">1.3</a> <a href="/wiki/Calculus/Trigonometry" title="Calculus/Trigonometry">Trigonometric functions</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed&#160; as of 16 November 2020"><img alt="75% developed&#160; as of 16 November 2020" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Graphing_functions" title="Calculus/Graphing functions">1.4</a>  <a href="/wiki/Calculus/Graphing_functions" title="Calculus/Graphing functions">Graphing functions</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed&#160; as of 20 November 2020"><img alt="75% developed&#160; as of 20 November 2020" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Rational_functions" title="Calculus/Rational functions">1.5</a> <a href="/wiki/Calculus/Rational_functions" title="Calculus/Rational functions">Rational functions</a>
+</p><p><a href="/wiki/Calculus/Conic_sections" title="Calculus/Conic sections">1.6</a> <a href="/wiki/Calculus/Conic_sections" title="Calculus/Conic sections">Conic sections</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed&#160; as of 21 November 2020"><img alt="75% developed&#160; as of 21 November 2020" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Precalculus/Exercises" title="Calculus/Precalculus/Exercises">1.7</a>  <a href="/wiki/Calculus/Precalculus/Exercises" title="Calculus/Precalculus/Exercises">Exercises</a>
+</p><p><a href="/wiki/Calculus/Hyperbolic_logarithm_and_angles" title="Calculus/Hyperbolic logarithm and angles">1.8</a>  <a href="/wiki/Calculus/Hyperbolic_logarithm_and_angles" title="Calculus/Hyperbolic logarithm and angles">Hyperbolic logarithm and angles</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed"><img alt="75% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span> 
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Limits"><a href="/wiki/Calculus/Limits" title="Calculus/Limits">Limits</a></h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Limits&amp;veaction=edit&amp;section=T-1" title="Edit section: Limits" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Limits&amp;action=edit&amp;section=T-1" title="Edit section&#039;s source code: Limits"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<figure class="mw-default-size mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:Limit-at-infinity-graph.png" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/6/66/Limit-at-infinity-graph.png/250px-Limit-at-infinity-graph.png" decoding="async" width="250" height="164" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/6/66/Limit-at-infinity-graph.png/500px-Limit-at-infinity-graph.png 1.5x" data-file-width="619" data-file-height="405" /></a><figcaption></figcaption></figure>
+<p><a href="/wiki/Calculus/Limits/An_Introduction_to_Limits" title="Calculus/Limits/An Introduction to Limits">2.1</a>  <a href="/wiki/Calculus/Limits/An_Introduction_to_Limits" title="Calculus/Limits/An Introduction to Limits">An Introduction to Limits</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed"><img alt="75% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Finite_Limits" title="Calculus/Finite Limits">2.2</a>  <a href="/wiki/Calculus/Finite_Limits" title="Calculus/Finite Limits">Finite Limits</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="50% developed"><img alt="50% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/50_percents.svg/20px-50_percents.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Infinite_Limits" title="Calculus/Infinite Limits">2.3</a>  <a href="/wiki/Calculus/Infinite_Limits" title="Calculus/Infinite Limits">Infinite Limits</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="50% developed"><img alt="50% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/50_percents.svg/20px-50_percents.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Continuity" title="Calculus/Continuity">2.4</a>  <a href="/wiki/Calculus/Continuity" title="Calculus/Continuity">Continuity</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="25% developed"><img alt="25% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/c/ce/25_percent.svg/20px-25_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Formal_Definition_of_the_Limit" title="Calculus/Formal Definition of the Limit">2.5</a>  <a href="/wiki/Calculus/Formal_Definition_of_the_Limit" title="Calculus/Formal Definition of the Limit">Formal Definition of the Limit</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="25% developed"><img alt="25% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/c/ce/25_percent.svg/20px-25_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Proofs_of_Some_Basic_Limit_Rules" title="Calculus/Proofs of Some Basic Limit Rules">2.6</a>  <a href="/wiki/Calculus/Proofs_of_Some_Basic_Limit_Rules" title="Calculus/Proofs of Some Basic Limit Rules">Proofs of Some Basic Limit Rules</a>
+</p><p><a href="/wiki/Calculus/Limits/Exercises" title="Calculus/Limits/Exercises">2.7</a>  <a href="/wiki/Calculus/Limits/Exercises" title="Calculus/Limits/Exercises">Exercises</a>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Differentiation"><a href="/wiki/Calculus/Differentiation" title="Calculus/Differentiation">Differentiation</a></h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Differentiation&amp;veaction=edit&amp;section=T-1" title="Edit section: Differentiation" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Differentiation&amp;action=edit&amp;section=T-1" title="Edit section&#039;s source code: Differentiation"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<div class="mw-heading mw-heading3"><h3 id="Basics_of_Differentiation">Basics of Differentiation <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed"><img alt="75% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span></h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Differentiation&amp;veaction=edit&amp;section=T-2" title="Edit section: Basics of Differentiation" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Differentiation&amp;action=edit&amp;section=T-2" title="Edit section&#039;s source code: Basics of Differentiation"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<figure class="mw-default-size mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:Derivative1.png" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Derivative1.png/250px-Derivative1.png" decoding="async" width="250" height="64" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Derivative1.png/500px-Derivative1.png 1.5x" data-file-width="1362" data-file-height="346" /></a><figcaption></figcaption></figure>
+<p><a href="/wiki/Calculus/Differentiation/Differentiation_Defined" title="Calculus/Differentiation/Differentiation Defined">3.1</a>  <a href="/wiki/Calculus/Differentiation/Differentiation_Defined" title="Calculus/Differentiation/Differentiation Defined">Differentiation Defined</a>
+</p><p><a href="/wiki/Calculus/Product_and_Quotient_Rules" title="Calculus/Product and Quotient Rules">3.2</a>  <a href="/wiki/Calculus/Product_and_Quotient_Rules" title="Calculus/Product and Quotient Rules">Product and Quotient Rules</a>
+</p><p><a href="/wiki/Calculus/Derivatives_of_Trigonometric_Functions" title="Calculus/Derivatives of Trigonometric Functions">3.3</a>  <a href="/wiki/Calculus/Derivatives_of_Trigonometric_Functions" title="Calculus/Derivatives of Trigonometric Functions">Derivatives of Trigonometric Functions</a>
+</p><p><a href="/wiki/Calculus/Chain_Rule" title="Calculus/Chain Rule">3.4</a>  <a href="/wiki/Calculus/Chain_Rule" title="Calculus/Chain Rule">Chain Rule</a>
+</p><p><a href="/wiki/Calculus/Higher_Order_Derivatives" title="Calculus/Higher Order Derivatives">3.5</a>  <a href="/wiki/Calculus/Higher_Order_Derivatives" title="Calculus/Higher Order Derivatives">Higher Order Derivatives: an introduction to second order derivatives</a>
+</p><p><a href="/wiki/Calculus/Implicit_Differentiation" title="Calculus/Implicit Differentiation">3.6</a>  <a href="/wiki/Calculus/Implicit_Differentiation" title="Calculus/Implicit Differentiation">Implicit Differentiation</a>
+</p><p><a href="/wiki/Calculus/Derivatives_of_Exponential_and_Logarithm_Functions" title="Calculus/Derivatives of Exponential and Logarithm Functions">3.7</a>  <a href="/wiki/Calculus/Derivatives_of_Exponential_and_Logarithm_Functions" title="Calculus/Derivatives of Exponential and Logarithm Functions">Derivatives of Exponential and Logarithm Functions</a>
+</p><p><a href="/wiki/Calculus/Derivatives_of_Hyperbolic_Functions" title="Calculus/Derivatives of Hyperbolic Functions">3.8</a>  <a href="/wiki/Calculus/Derivatives_of_Hyperbolic_Functions" title="Calculus/Derivatives of Hyperbolic Functions">Derivatives of Hyperbolic Functions</a>
+</p><p><a href="/wiki/Calculus/Some_Important_Theorems" title="Calculus/Some Important Theorems">3.9</a>  <a href="/wiki/Calculus/Some_Important_Theorems" title="Calculus/Some Important Theorems">Some Important Theorems</a>
+</p><p><a href="/wiki/Calculus/Differentiation/Basics_of_Differentiation/Exercises" title="Calculus/Differentiation/Basics of Differentiation/Exercises">3.10</a>  <a href="/wiki/Calculus/Differentiation/Basics_of_Differentiation/Exercises" title="Calculus/Differentiation/Basics of Differentiation/Exercises">Exercises</a>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Applications_of_Derivatives">Applications of Derivatives <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="50% developed"><img alt="50% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/50_percents.svg/20px-50_percents.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span></h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Differentiation&amp;veaction=edit&amp;section=T-3" title="Edit section: Applications of Derivatives" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Differentiation&amp;action=edit&amp;section=T-3" title="Edit section&#039;s source code: Applications of Derivatives"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/L%27H%C3%B4pital%27s_Rule" title="Calculus/L&#39;Hôpital&#39;s Rule">3.11</a>  <a href="/wiki/Calculus/L%27H%C3%B4pital%27s_Rule" title="Calculus/L&#39;Hôpital&#39;s Rule">L'Hôpital's Rule</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed"><img alt="75% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Extrema_and_Points_of_Inflection" title="Calculus/Extrema and Points of Inflection">3.12</a>  <a href="/wiki/Calculus/Extrema_and_Points_of_Inflection" title="Calculus/Extrema and Points of Inflection">Extrema and Points of Inflection</a>
+</p><p><a href="/wiki/Calculus/Newton%27s_Method" title="Calculus/Newton&#39;s Method">3.13</a>  <a href="/wiki/Calculus/Newton%27s_Method" title="Calculus/Newton&#39;s Method">Newton's Method</a>
+</p><p><a href="/wiki/Calculus/Related_Rates" title="Calculus/Related Rates">3.14</a>  <a href="/wiki/Calculus/Related_Rates" title="Calculus/Related Rates">Related Rates</a>
+</p><p><a href="/wiki/Calculus/Optimization" title="Calculus/Optimization">3.15</a>  <a href="/wiki/Calculus/Optimization" title="Calculus/Optimization">Optimization</a>
+</p><p><a href="/wiki/Calculus/Euler%27s_Method" title="Calculus/Euler&#39;s Method">3.16</a>  <a href="/wiki/Calculus/Euler%27s_Method" title="Calculus/Euler&#39;s Method">Euler's Method</a>
+</p><p><a href="/wiki/Calculus/Approximating_Values_of_Functions" title="Calculus/Approximating Values of Functions">3.17</a>  <a href="/wiki/Calculus/Approximating_Values_of_Functions" title="Calculus/Approximating Values of Functions">Approximating Values of Functions</a>
+</p><p><a href="/wiki/Calculus/Differentiation/Applications_of_Derivatives/Exercises" title="Calculus/Differentiation/Applications of Derivatives/Exercises">3.18</a>  <a href="/wiki/Calculus/Differentiation/Applications_of_Derivatives/Exercises" title="Calculus/Differentiation/Applications of Derivatives/Exercises">Exercises</a>
+</p><p><br />
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Integration"><a href="/wiki/Calculus/Integration" title="Calculus/Integration">Integration</a></h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Integration&amp;veaction=edit&amp;section=T-1" title="Edit section: Integration" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Integration&amp;action=edit&amp;section=T-1" title="Edit section&#039;s source code: Integration"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<figure class="mw-default-size mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:Integral.svg" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/5/57/Integral.svg/250px-Integral.svg.png" decoding="async" width="250" height="174" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/5/57/Integral.svg/500px-Integral.svg.png 1.5x" data-file-width="667" data-file-height="464" /></a><figcaption>The definite integral of a function <i>f</i>(<i>x</i>) from <i>x</i>=0 to <i>x</i>=<i>a</i> is equal to the area under the curve from 0 to <i>a</i>.</figcaption></figure>
+<div class="mw-heading mw-heading3"><h3 id="Basics_of_Integration">Basics of Integration</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Integration&amp;veaction=edit&amp;section=T-2" title="Edit section: Basics of Integration" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Integration&amp;action=edit&amp;section=T-2" title="Edit section&#039;s source code: Basics of Integration"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Definite_integral" title="Calculus/Definite integral">4.1</a>  <a href="/wiki/Calculus/Definite_integral" title="Calculus/Definite integral">Definite integral</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="25% developed"><img alt="25% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/c/ce/25_percent.svg/20px-25_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Fundamental_Theorem_of_Calculus" title="Calculus/Fundamental Theorem of Calculus">4.2</a>  <a href="/wiki/Calculus/Fundamental_Theorem_of_Calculus" title="Calculus/Fundamental Theorem of Calculus">Fundamental Theorem of Calculus</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="25% developed"><img alt="25% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/c/ce/25_percent.svg/20px-25_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Indefinite_integral" title="Calculus/Indefinite integral">4.3</a>  <a href="/wiki/Calculus/Indefinite_integral" title="Calculus/Indefinite integral">Indefinite integral</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="25% developed"><img alt="25% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/c/ce/25_percent.svg/20px-25_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Improper_Integrals" title="Calculus/Improper Integrals">4.4</a>  <a href="/wiki/Calculus/Improper_Integrals" title="Calculus/Improper Integrals">Improper Integrals</a>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Integration_Techniques">Integration Techniques</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Integration&amp;veaction=edit&amp;section=T-3" title="Edit section: Integration Techniques" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Integration&amp;action=edit&amp;section=T-3" title="Edit section&#039;s source code: Integration Techniques"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<figure class="mw-default-size mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:1-D_kinematics.svg" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/3/30/1-D_kinematics.svg/250px-1-D_kinematics.svg.png" decoding="async" width="250" height="264" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/3/30/1-D_kinematics.svg/500px-1-D_kinematics.svg.png 1.5x" data-file-width="445" data-file-height="470" /></a><figcaption><b>From bottom to top</b>: <ul> <li>an acceleration function <i>a</i>(<i>t</i>);</li> <li>the integral of the acceleration is the velocity function <i>v</i>(<i>t</i>);</li> <li>and the integral of the velocity is the distance function <i>s</i>(<i>t</i>).</li> </ul></figcaption></figure>
+<p><a href="/wiki/Calculus/Integration_techniques/Infinite_Sums" title="Calculus/Integration techniques/Infinite Sums">4.5</a> <a href="/wiki/Calculus/Integration_techniques/Infinite_Sums" title="Calculus/Integration techniques/Infinite Sums">Infinite Sums</a>
+</p><p><a href="/wiki/Calculus/Integration_techniques/Recognizing_Derivatives_and_the_Substitution_Rule" title="Calculus/Integration techniques/Recognizing Derivatives and the Substitution Rule">4.6</a> <a href="/wiki/Calculus/Integration_techniques/Recognizing_Derivatives_and_the_Substitution_Rule" title="Calculus/Integration techniques/Recognizing Derivatives and the Substitution Rule">Derivative Rules and the Substitution Rule</a>
+</p><p><a href="/wiki/Calculus/Integration_techniques/Integration_by_Parts" title="Calculus/Integration techniques/Integration by Parts">4.7</a> <a href="/wiki/Calculus/Integration_techniques/Integration_by_Parts" title="Calculus/Integration techniques/Integration by Parts">Integration by Parts</a>
+</p><p><a href="/wiki/Calculus/Integration_techniques/Trigonometric_Substitution" title="Calculus/Integration techniques/Trigonometric Substitution">4.8</a> <a href="/wiki/Calculus/Integration_techniques/Trigonometric_Substitution" title="Calculus/Integration techniques/Trigonometric Substitution">Trigonometric Substitutions</a>
+</p><p><a href="/wiki/Calculus/Integration_techniques/Trigonometric_Integrals" title="Calculus/Integration techniques/Trigonometric Integrals">4.9</a> <a href="/wiki/Calculus/Integration_techniques/Trigonometric_Integrals" title="Calculus/Integration techniques/Trigonometric Integrals">Trigonometric Integrals</a>
+</p><p><a href="/wiki/Calculus/Integration_techniques/Partial_Fraction_Decomposition" title="Calculus/Integration techniques/Partial Fraction Decomposition">4.10</a> <a href="/wiki/Calculus/Integration_techniques/Partial_Fraction_Decomposition" title="Calculus/Integration techniques/Partial Fraction Decomposition">Rational Functions by Partial Fraction Decomposition</a>
+</p><p><a href="/wiki/Calculus/Integration_techniques/Tangent_Half_Angle" title="Calculus/Integration techniques/Tangent Half Angle">4.11</a> <a href="/wiki/Calculus/Integration_techniques/Tangent_Half_Angle" title="Calculus/Integration techniques/Tangent Half Angle">Tangent Half Angle Substitution</a>
+</p><p><a href="/wiki/Calculus/Integration_techniques/Reduction_Formula" title="Calculus/Integration techniques/Reduction Formula">4.12</a> <a href="/wiki/Calculus/Integration_techniques/Reduction_Formula" title="Calculus/Integration techniques/Reduction Formula">Reduction Formula</a>
+</p><p><a href="/wiki/Calculus/Integration_techniques/Irrational_Functions" title="Calculus/Integration techniques/Irrational Functions">4.13</a> <a href="/wiki/Calculus/Integration_techniques/Irrational_Functions" title="Calculus/Integration techniques/Irrational Functions">Irrational Functions</a>
+</p><p><a href="/wiki/Calculus/Integration_techniques/Numerical_Approximations" title="Calculus/Integration techniques/Numerical Approximations">4.14</a> <a href="/wiki/Calculus/Integration_techniques/Numerical_Approximations" title="Calculus/Integration techniques/Numerical Approximations">Numerical Approximations</a>
+</p><p><a href="/wiki/Calculus/Integration/Exercises" title="Calculus/Integration/Exercises">4.15</a>  <a href="/wiki/Calculus/Integration/Exercises" title="Calculus/Integration/Exercises">Exercises</a>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Applications_of_Integration">Applications of Integration</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Integration&amp;veaction=edit&amp;section=T-4" title="Edit section: Applications of Integration" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Integration&amp;action=edit&amp;section=T-4" title="Edit section&#039;s source code: Applications of Integration"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Area" title="Calculus/Area">4.16</a>  <a href="/wiki/Calculus/Area" title="Calculus/Area">Area</a>
+</p><p><a href="/wiki/Calculus/Volume" title="Calculus/Volume">4.17</a>  <a href="/wiki/Calculus/Volume" title="Calculus/Volume">Volume</a>
+</p><p><a href="/wiki/Calculus/Volume_of_solids_of_revolution" title="Calculus/Volume of solids of revolution">4.18</a>  <a href="/wiki/Calculus/Volume_of_solids_of_revolution" title="Calculus/Volume of solids of revolution">Volume of Solids of Revolution</a>
+</p><p><a href="/wiki/Calculus/Arc_length" title="Calculus/Arc length">4.19</a>  <a href="/wiki/Calculus/Arc_length" title="Calculus/Arc length">Arc Length</a>
+</p><p><a href="/wiki/Calculus/Surface_area" title="Calculus/Surface area">4.20</a>  <a href="/wiki/Calculus/Surface_area" title="Calculus/Surface area">Surface Area</a>
+</p><p><a href="/wiki/Calculus/Work" title="Calculus/Work">4.21</a>  <a href="/wiki/Calculus/Work" title="Calculus/Work">Work</a>
+</p><p><a href="/wiki/Calculus/Centre_of_mass" title="Calculus/Centre of mass">4.22</a>  <a href="/wiki/Calculus/Centre_of_mass" title="Calculus/Centre of mass">Center of Mass</a>
+</p><p><a href="/wiki/Calculus/Pressure_and_force" title="Calculus/Pressure and force">4.23</a>  <a href="/wiki/Calculus/Pressure_and_force" title="Calculus/Pressure and force">Pressure and Force</a>
+</p><p><a href="/wiki/Calculus/Probability" title="Calculus/Probability">4.24</a>  <a href="/wiki/Calculus/Probability" title="Calculus/Probability">Probability</a>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Parametric_and_Polar_Equations"><a href="/wiki/Calculus/Parametric_and_Polar_Equations" title="Calculus/Parametric and Polar Equations">Parametric and Polar Equations</a></h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Parametric_and_Polar_Equations&amp;veaction=edit&amp;section=T-1" title="Edit section: Parametric and Polar Equations" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Parametric_and_Polar_Equations&amp;action=edit&amp;section=T-1" title="Edit section&#039;s source code: Parametric and Polar Equations"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<figure class="mw-default-size mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:HuggingRoseStarconstructionJohnManuel.png" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/9/9d/HuggingRoseStarconstructionJohnManuel.png/250px-HuggingRoseStarconstructionJohnManuel.png" decoding="async" width="250" height="249" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/9/9d/HuggingRoseStarconstructionJohnManuel.png/500px-HuggingRoseStarconstructionJohnManuel.png 1.5x" data-file-width="927" data-file-height="925" /></a><figcaption></figcaption></figure>
+<div class="mw-heading mw-heading3"><h3 id="Parametric_Equations">Parametric Equations</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Parametric_and_Polar_Equations&amp;veaction=edit&amp;section=T-2" title="Edit section: Parametric Equations" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Parametric_and_Polar_Equations&amp;action=edit&amp;section=T-2" title="Edit section&#039;s source code: Parametric Equations"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Parametric_Introduction" title="Calculus/Parametric Introduction">5.1</a>  <a href="/wiki/Calculus/Parametric_Introduction" title="Calculus/Parametric Introduction">Introduction to Parametric Equations</a>
+</p><p><a href="/wiki/Calculus/Parametric_Differentiation" title="Calculus/Parametric Differentiation">5.2</a>  <a href="/wiki/Calculus/Parametric_Differentiation" title="Calculus/Parametric Differentiation">Differentiation and Parametric Equations</a>
+</p><p><a href="/wiki/Calculus/Parametric_Integration" title="Calculus/Parametric Integration">5.3</a>  <a href="/wiki/Calculus/Parametric_Integration" title="Calculus/Parametric Integration">Integration and Parametric Equations</a>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Polar_Equations">Polar Equations</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Parametric_and_Polar_Equations&amp;veaction=edit&amp;section=T-3" title="Edit section: Polar Equations" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Parametric_and_Polar_Equations&amp;action=edit&amp;section=T-3" title="Edit section&#039;s source code: Polar Equations"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Polar_Introduction" title="Calculus/Polar Introduction">5.5</a>  <a href="/wiki/Calculus/Polar_Introduction" title="Calculus/Polar Introduction">Introduction to Polar Equations</a>
+</p><p><a href="/wiki/Calculus/Polar_Differentiation" title="Calculus/Polar Differentiation">5.6</a>  <a href="/wiki/Calculus/Polar_Differentiation" title="Calculus/Polar Differentiation">Differentiation and Polar Equations</a>
+</p><p><a href="/wiki/Calculus/Polar_Integration" title="Calculus/Polar Integration">5.7</a>  <a href="/wiki/Calculus/Polar_Integration" title="Calculus/Polar Integration">Integration and Polar Equations</a>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Sequences_and_Series"><a href="/wiki/Calculus/Sequences_and_Series" title="Calculus/Sequences and Series">Sequences and Series</a></h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;veaction=edit&amp;section=T-1" title="Edit section: Sequences and Series" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;action=edit&amp;section=T-1" title="Edit section&#039;s source code: Sequences and Series"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<div class="mw-heading mw-heading3"><h3 id="Sequences">Sequences</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;veaction=edit&amp;section=T-2" title="Edit section: Sequences" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;action=edit&amp;section=T-2" title="Edit section&#039;s source code: Sequences"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Definition_of_a_Sequence" title="Calculus/Definition of a Sequence">6.1</a>  <a href="/wiki/Calculus/Definition_of_a_Sequence" title="Calculus/Definition of a Sequence">Definition of a Sequence</a>
+</p><p><a href="/wiki/Calculus/Sequences" title="Calculus/Sequences">6.2</a>  <a href="/wiki/Calculus/Sequences" title="Calculus/Sequences">Sequences</a>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Series_and_Tests">Series and Tests</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;veaction=edit&amp;section=T-3" title="Edit section: Series and Tests" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;action=edit&amp;section=T-3" title="Edit section&#039;s source code: Series and Tests"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Definition_of_a_Series" title="Calculus/Definition of a Series">6.3</a>  <a href="/wiki/Calculus/Definition_of_a_Series" title="Calculus/Definition of a Series">Definition of a Series</a>
+</p><p><a href="/wiki/Calculus/Series" title="Calculus/Series">6.4</a>  <a href="/wiki/Calculus/Series" title="Calculus/Series">Series</a>
+</p><p><a href="/wiki/Calculus/Limit_Test_for_Convergence" class="mw-redirect" title="Calculus/Limit Test for Convergence">6.5</a>  <a href="/wiki/Calculus/Divergence_Test" title="Calculus/Divergence Test">Divergence Test</a>
+</p><p><a href="/wiki/Calculus/Ratio_Test" title="Calculus/Ratio Test">6.6</a>  <a href="/wiki/Calculus/Ratio_Test" title="Calculus/Ratio Test">Ratio Test</a>
+</p><p><a href="/wiki/Calculus/Limit_Comparison_Test" title="Calculus/Limit Comparison Test">6.7</a>  <a href="/wiki/Calculus/Limit_Comparison_Test" title="Calculus/Limit Comparison Test">Limit Comparison Test</a>
+</p><p><a href="/wiki/Calculus/Comparison_Test_for_Convergence" class="mw-redirect" title="Calculus/Comparison Test for Convergence">6.8</a>  <a href="/wiki/Calculus/Direct_Comparison_Test" title="Calculus/Direct Comparison Test">Direct Comparison Test</a>
+</p><p><a href="/wiki/Calculus/Integral_Test_for_Convergence" class="mw-redirect" title="Calculus/Integral Test for Convergence">6.9</a>  <a href="/wiki/Calculus/Integral_Test" title="Calculus/Integral Test">Integral Test</a>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Convergence">Convergence</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;veaction=edit&amp;section=T-4" title="Edit section: Convergence" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;action=edit&amp;section=T-4" title="Edit section&#039;s source code: Convergence"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Absolute_and_Conditional_Convergence" title="Calculus/Absolute and Conditional Convergence">6.10</a>  <a href="/wiki/Calculus/Absolute_and_Conditional_Convergence" title="Calculus/Absolute and Conditional Convergence">Absolute and Conditional Convergence</a>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Series_and_Calculus">Series and Calculus</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;veaction=edit&amp;section=T-5" title="Edit section: Series and Calculus" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;action=edit&amp;section=T-5" title="Edit section&#039;s source code: Series and Calculus"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Taylor_series" title="Calculus/Taylor series">6.11</a>  <a href="/wiki/Calculus/Taylor_series" title="Calculus/Taylor series">Taylor series</a>
+</p><p><a href="/wiki/Calculus/Power_series" title="Calculus/Power series">6.12</a>  <a href="/wiki/Calculus/Power_series" title="Calculus/Power series">Power series</a>
+</p><p><a href="/wiki/Calculus/Leibniz%27_formula_for_pi" title="Calculus/Leibniz&#39; formula for pi">6.13</a> <a href="/wiki/Calculus/Leibniz%27_formula_for_pi" title="Calculus/Leibniz&#39; formula for pi">Leibniz' formula for pi</a>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Exercises">Exercises</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;veaction=edit&amp;section=T-6" title="Edit section: Exercises" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Sequences_and_Series&amp;action=edit&amp;section=T-6" title="Edit section&#039;s source code: Exercises"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Sequences_and_Series/Exercises" title="Calculus/Sequences and Series/Exercises">6.14</a>  <a href="/wiki/Calculus/Sequences_and_Series/Exercises" title="Calculus/Sequences and Series/Exercises">Exercises</a>
+</p><p><br />
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Multivariable_Calculus"><a href="/wiki/Calculus/Multivariable_Calculus" title="Calculus/Multivariable Calculus">Multivariable Calculus</a></h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Multivariable_Calculus&amp;veaction=edit&amp;section=T-1" title="Edit section: Multivariable Calculus" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Multivariable_Calculus&amp;action=edit&amp;section=T-1" title="Edit section&#039;s source code: Multivariable Calculus"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<figure class="mw-default-size mw-halign-right" typeof="mw:File/Thumb"><a href="/wiki/File:Triple_Integral_Example_2.svg" class="mw-file-description"><img src="//upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Triple_Integral_Example_2.svg/250px-Triple_Integral_Example_2.svg.png" decoding="async" width="250" height="250" class="mw-file-element" srcset="//upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Triple_Integral_Example_2.svg/500px-Triple_Integral_Example_2.svg.png 1.5x" data-file-width="500" data-file-height="500" /></a><figcaption>This is an example of using spherical coordinates in 3 dimensions to calculate the volume of a given shape</figcaption></figure>
+<div class="mw-heading mw-heading3"><h3 id="Introduction_to_Multivariable_Calculus">Introduction to Multivariable Calculus</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Multivariable_Calculus&amp;veaction=edit&amp;section=T-2" title="Edit section: Introduction to Multivariable Calculus" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Multivariable_Calculus&amp;action=edit&amp;section=T-2" title="Edit section&#039;s source code: Introduction to Multivariable Calculus"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Vectors" title="Calculus/Vectors">7.1</a>  <a href="/wiki/Calculus/Vectors" title="Calculus/Vectors">Vectors</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed"><img alt="75% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Curves_and_Surfaces_in_Space" title="Calculus/Curves and Surfaces in Space">7.2</a>  <a href="/wiki/Calculus/Curves_and_Surfaces_in_Space" title="Calculus/Curves and Surfaces in Space">Curves and Surfaces in Space</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed&#160; as of 9 Feb 2021"><img alt="75% developed&#160; as of 9 Feb 2021" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Vector_Functions" title="Calculus/Vector Functions">7.3</a> <a href="/wiki/Calculus/Vector_Functions" title="Calculus/Vector Functions">Vector Functions</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed&#160; as of 11 Mar 2021"><img alt="75% developed&#160; as of 11 Mar 2021" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Introduction_to_multivariable_calculus" title="Calculus/Introduction to multivariable calculus">7.4</a>  <a href="/wiki/Calculus/Introduction_to_multivariable_calculus" title="Calculus/Introduction to multivariable calculus">Introduction to multivariable calculus</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="50% developed"><img alt="50% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/50_percents.svg/20px-50_percents.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Differentiation_2">Differentiation</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Multivariable_Calculus&amp;veaction=edit&amp;section=T-3" title="Edit section: Differentiation" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Multivariable_Calculus&amp;action=edit&amp;section=T-3" title="Edit section&#039;s source code: Differentiation"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Multivariable_Calculus/Limits_and_Continuity" title="Calculus/Multivariable Calculus/Limits and Continuity">7.5</a> <a href="/wiki/Calculus/Multivariable_Calculus/Limits_and_Continuity" title="Calculus/Multivariable Calculus/Limits and Continuity">Limits and Continuity</a>
+</p><p><a href="/wiki/Calculus/Multivariable_Calculus/Partial_Derivatives" title="Calculus/Multivariable Calculus/Partial Derivatives">7.6</a> <a href="/wiki/Calculus/Multivariable_Calculus/Partial_Derivatives" title="Calculus/Multivariable Calculus/Partial Derivatives">Partial Derivatives</a>
+</p><p><a href="/wiki/Calculus/The_chain_rule_and_Clairaut%27s_theorem" title="Calculus/The chain rule and Clairaut&#39;s theorem">7.7</a>  <a href="/wiki/Calculus/The_chain_rule_and_Clairaut%27s_theorem" title="Calculus/The chain rule and Clairaut&#39;s theorem">The chain rule and Clairaut's theorem</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="50% developed"><img alt="50% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/50_percents.svg/20px-50_percents.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Multivariable_Calculus/Chain_Rule" title="Calculus/Multivariable Calculus/Chain Rule">7.8</a> <a href="/wiki/Calculus/Multivariable_Calculus/Chain_Rule" title="Calculus/Multivariable Calculus/Chain Rule">Chain Rule</a>
+</p><p><a href="/wiki/Calculus/Directional_derivatives_and_the_gradient_vector" title="Calculus/Directional derivatives and the gradient vector">7.9</a> <a href="/wiki/Calculus/Directional_derivatives_and_the_gradient_vector" title="Calculus/Directional derivatives and the gradient vector">Directional derivatives and the gradient vector</a>
+</p>
+<ul><li><a href="/wiki/Calculus/Multivariate_optimisation:_The_Lagrangian" title="Calculus/Multivariate optimisation: The Lagrangian">Multivariate optimisation: The Lagrangian</a><span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="0% developed"><img alt="0% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/60/00_percent.svg/20px-00_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span></li>
+<li><a href="/wiki/Calculus/Calculus_on_matrices" title="Calculus/Calculus on matrices">Calculus on matrices</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="50% developed"><img alt="50% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/50_percents.svg/20px-50_percents.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span></li></ul>
+<p><a href="/wiki/Calculus/Derivatives_of_multivariate_functions" title="Calculus/Derivatives of multivariate functions">7.10</a>  <a href="/wiki/Calculus/Derivatives_of_multivariate_functions" title="Calculus/Derivatives of multivariate functions">Derivatives of Multivariate Functions</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="50% developed"><img alt="50% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/50_percents.svg/20px-50_percents.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Inverse_function_theorem,_implicit_function_theorem" title="Calculus/Inverse function theorem, implicit function theorem">7.11</a>  <a href="/wiki/Calculus/Inverse_function_theorem,_implicit_function_theorem" title="Calculus/Inverse function theorem, implicit function theorem">Inverse Function Theorem, Implicit Function Theorem</a> (optional) <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="100% developed"><img alt="100% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/2/24/100_percent.svg/20px-100_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Integration_2">Integration</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Multivariable_Calculus&amp;veaction=edit&amp;section=T-4" title="Edit section: Integration" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Multivariable_Calculus&amp;action=edit&amp;section=T-4" title="Edit section&#039;s source code: Integration"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Multiple_integration" title="Calculus/Multiple integration">7.12</a> <a href="/wiki/Calculus/Multiple_integration" title="Calculus/Multiple integration">Multiple integration</a>
+</p>
+<ul><li>Old: <a href="/wiki/Calculus/Multivariable_Calculus/Double_Integrals" title="Calculus/Multivariable Calculus/Double Integrals">Double Integrals</a></li></ul>
+<p><a href="/wiki/Calculus/Change_of_variables" title="Calculus/Change of variables">7.13</a> <a href="/wiki/Calculus/Change_of_variables" title="Calculus/Change of variables">Change of variables</a>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Vector_calculus">Vector calculus</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Multivariable_Calculus&amp;veaction=edit&amp;section=T-5" title="Edit section: Vector calculus" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Multivariable_Calculus&amp;action=edit&amp;section=T-5" title="Edit section&#039;s source code: Vector calculus"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Vector_calculus" title="Calculus/Vector calculus">7.14</a>  <a href="/wiki/Calculus/Vector_calculus" title="Calculus/Vector calculus">Vector Calculus</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="100% developed"><img alt="100% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/2/24/100_percent.svg/20px-100_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Vector_calculus_identities" title="Calculus/Vector calculus identities">7.15</a>  <a href="/wiki/Calculus/Vector_calculus_identities" title="Calculus/Vector calculus identities">Vector Calculus Identities</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="100% developed"><img alt="100% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/2/24/100_percent.svg/20px-100_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Inverting_vector_calculus_operators" title="Calculus/Inverting vector calculus operators">7.16</a>  <a href="/wiki/Calculus/Inverting_vector_calculus_operators" title="Calculus/Inverting vector calculus operators">Inverting Vector Calculus Operators</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="100% developed"><img alt="100% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/2/24/100_percent.svg/20px-100_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Points,_paths,_surfaces,_and_volumes" title="Calculus/Points, paths, surfaces, and volumes">7.17</a>  <a href="/wiki/Calculus/Points,_paths,_surfaces,_and_volumes" title="Calculus/Points, paths, surfaces, and volumes">Points, Paths, Surfaces, and Volumes</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed"><img alt="75% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Helmholtz_Decomposition_Theorem" title="Calculus/Helmholtz Decomposition Theorem">7.18</a>  <a href="/wiki/Calculus/Helmholtz_Decomposition_Theorem" title="Calculus/Helmholtz Decomposition Theorem">Helmholtz Decomposition Theorem</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="75% developed"><img alt="75% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/75_percent.svg/20px-75_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Discrete_vector_calculus" title="Calculus/Discrete vector calculus">7.19</a>  <a href="/wiki/Calculus/Discrete_vector_calculus" title="Calculus/Discrete vector calculus">Discrete Analog to Vector Calculus</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="100% developed"><img alt="100% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/2/24/100_percent.svg/20px-100_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span> 
+</p><p><a href="/wiki/Calculus/Multivariable_and_differential_calculus:Exercises" title="Calculus/Multivariable and differential calculus:Exercises">7.20</a>  <a href="/wiki/Calculus/Multivariable_and_differential_calculus:Exercises" title="Calculus/Multivariable and differential calculus:Exercises">Exercises</a>
+</p><p><br />
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Differential_Equations"><a href="/wiki/Calculus/Differential_Equations" title="Calculus/Differential Equations">Differential Equations</a></h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Differential_Equations&amp;veaction=edit&amp;section=T-1" title="Edit section: Differential Equations" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Differential_Equations&amp;action=edit&amp;section=T-1" title="Edit section&#039;s source code: Differential Equations"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Ordinary_differential_equations" title="Calculus/Ordinary differential equations">8.1</a>  <a href="/wiki/Calculus/Ordinary_differential_equations" title="Calculus/Ordinary differential equations">Ordinary Differential Equations</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="25% developed"><img alt="25% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/c/ce/25_percent.svg/20px-25_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Partial_differential_equations" title="Calculus/Partial differential equations">8.2</a>  <a href="/wiki/Calculus/Partial_differential_equations" title="Calculus/Partial differential equations">Partial Differential Equations</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="50% developed"><img alt="50% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/50_percents.svg/20px-50_percents.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Extensions"><a href="/wiki/Calculus/Extensions" title="Calculus/Extensions">Extensions</a></h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Extensions&amp;veaction=edit&amp;section=T-1" title="Edit section: Extensions" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Extensions&amp;action=edit&amp;section=T-1" title="Edit section&#039;s source code: Extensions"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<div class="mw-heading mw-heading3"><h3 id="Advanced_Integration_Techniques">Advanced Integration Techniques</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Extensions&amp;veaction=edit&amp;section=T-2" title="Edit section: Advanced Integration Techniques" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Extensions&amp;action=edit&amp;section=T-2" title="Edit section&#039;s source code: Advanced Integration Techniques"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Integration_techniques/Integration_by_Complexifying" title="Calculus/Integration techniques/Integration by Complexifying">9.1</a>  <a href="/wiki/Calculus/Integration_techniques/Integration_by_Complexifying" title="Calculus/Integration techniques/Integration by Complexifying">Complexifying</a>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Further_Analysis">Further Analysis</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Extensions&amp;veaction=edit&amp;section=T-3" title="Edit section: Further Analysis" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Extensions&amp;action=edit&amp;section=T-3" title="Edit section&#039;s source code: Further Analysis"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Systems_of_ordinary_differential_equations" title="Calculus/Systems of ordinary differential equations">9.2</a>  <a href="/wiki/Calculus/Systems_of_ordinary_differential_equations" title="Calculus/Systems of ordinary differential equations">Systems of Ordinary Differential Equations</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="0% developed"><img alt="0% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/60/00_percent.svg/20px-00_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Formal_Theory_of_Calculus">Formal Theory of Calculus</h3><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/Extensions&amp;veaction=edit&amp;section=T-4" title="Edit section: Formal Theory of Calculus" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/Extensions&amp;action=edit&amp;section=T-4" title="Edit section&#039;s source code: Formal Theory of Calculus"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<p><a href="/wiki/Calculus/Real_numbers" title="Calculus/Real numbers">9.3</a>  <a href="/wiki/Calculus/Real_numbers" title="Calculus/Real numbers">Real Numbers</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="25% developed"><img alt="25% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/c/ce/25_percent.svg/20px-25_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Complex_numbers" title="Calculus/Complex numbers">9.4</a>  <a href="/wiki/Calculus/Complex_numbers" title="Calculus/Complex numbers">Complex Numbers</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="50% developed"><img alt="50% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/6/62/50_percents.svg/20px-50_percents.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p><p><a href="/wiki/Calculus/Hyperbolic_angle" title="Calculus/Hyperbolic angle">9.5</a>  <a href="/wiki/Calculus/Hyperbolic_angle" title="Calculus/Hyperbolic angle">Hyperbolic Angle</a> <span class="noprint"><span typeof="mw:File"><a href="/wiki/Help:Development_stages" title="100% developed"><img alt="100% developed" src="//upload.wikimedia.org/wikipedia/commons/thumb/2/24/100_percent.svg/20px-100_percent.svg.png" decoding="async" width="9" height="9" class="mw-file-element" data-file-width="9" data-file-height="9" /></a></span></span>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="References">References</h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus/References&amp;veaction=edit&amp;section=T-1" title="Edit section: References" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus/References&amp;action=edit&amp;section=T-1" title="Edit section&#039;s source code: References"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<ul><li>Lester R. Ford, Sr. &amp; Jr. (1963) <a rel="nofollow" class="external text" href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015000971625;view=1up;seq=9">Calculus</a>, McGraw-Hill via HathiTrust</li>
+<li><a href="https://en.wikipedia.org/wiki/Mellen_W._Haskell" class="extiw" title="w:Mellen W. Haskell">w:Mellen W. Haskell</a> (1895) <a rel="nofollow" class="external text" href="http://www.ams.org/journals/bull/1895-01-06/S0002-9904-1895-00266-9/S0002-9904-1895-00266-9.pdf">On the introduction of the notion of hyperbolic functions</a> <i>Bulletin of the American Mathematical Society</i> 1(6):155–9.</li></ul>
+<ul><li><a href="/wiki/Calculus/Table_of_Trigonometry" title="Calculus/Table of Trigonometry">Table of Trigonometry</a></li>
+<li><a href="/wiki/Calculus/Summation_notation" title="Calculus/Summation notation">Summation notation</a></li>
+<li><a href="/wiki/Calculus/Tables_of_Derivatives" title="Calculus/Tables of Derivatives">Tables of Derivatives</a></li>
+<li><a href="/wiki/Calculus/Tables_of_Integrals" title="Calculus/Tables of Integrals">Tables of Integrals</a></li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Acknowledgements_and_Further_Reading"><a href="/wiki/Calculus/Acknowledgements" title="Calculus/Acknowledgements">Acknowledgements and Further Reading</a></h2><span class="mw-editsection"><span class="mw-editsection-bracket">[</span><a href="/w/index.php?title=Calculus&amp;veaction=edit&amp;section=1" title="Edit section: Acknowledgements and Further Reading" class="mw-editsection-visualeditor"><span>edit</span></a><span class="mw-editsection-divider"> | </span><a href="/w/index.php?title=Calculus&amp;action=edit&amp;section=1" title="Edit section&#039;s source code: Acknowledgements and Further Reading"><span>edit source</span></a><span class="mw-editsection-bracket">]</span></span></div>
+<div class="noprint" align="center">
+<p><b>Navigation</b>: 
+<span style="font-size: smaller;">
+<a class="mw-selflink selflink">Main Page</a> · 
+<a href="/wiki/Calculus/Precalculus" title="Calculus/Precalculus">Precalculus</a> ·
+<a href="/wiki/Calculus/Limits" title="Calculus/Limits">Limits</a> ·
+<a href="/wiki/Calculus/Differentiation" title="Calculus/Differentiation">Differentiation</a> · 
+<a href="/wiki/Calculus/Integration" title="Calculus/Integration">Integration</a> · 
+<a href="/wiki/Calculus/Parametric_and_Polar_Equations" title="Calculus/Parametric and Polar Equations">Parametric and Polar Equations</a> · 
+<a href="/wiki/Calculus/Sequences_and_Series" title="Calculus/Sequences and Series">Sequences and Series</a> · 
+<a href="/wiki/Calculus/Multivariable_Calculus" title="Calculus/Multivariable Calculus">Multivariable Calculus</a> · 
+<a href="/wiki/Calculus/Extensions" title="Calculus/Extensions">Extensions</a> · 
+<a href="/wiki/Calculus/References" title="Calculus/References">References</a>
+</span>
+</p>
+</div>      
+
+<!-- 
+NewPP limit report
+Parsed by mw‐web.codfw.main‐ff4bf79f8‐fk4zw
+Cached time: 20260101161512
+Cache expiry: 2592000
+Reduced expiry: false
+Complications: [no‐toc]
+CPU time usage: 0.377 seconds
+Real time usage: 0.515 seconds
+Preprocessor visited node count: 11422/1000000
+Revision size: 1539/2097152 bytes
+Post‐expand include size: 80750/2097152 bytes
+Template argument size: 14164/2097152 bytes
+Highest expansion depth: 30/100
+Expensive parser function count: 4/500
+Unstrip recursion depth: 0/20
+Unstrip post‐expand size: 7004/5000000 bytes
+Lua time usage: 0.172/10.000 seconds
+Lua memory usage: 2361898/52428800 bytes
+Number of Wikibase entities loaded: 0/500
+-->
+<!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%  425.791      1 -total
+ 41.34%  176.016      1 Template:Shelves
+ 18.58%   79.098      4 Template:Subjects/leaf
+ 17.96%   76.463      4 Template:Subjects/0
+ 13.45%   57.280     27 Template:Evalx
+ 11.63%   49.505     28 Template:Parsable
+ 10.63%   45.272      1 Template:Mergefrom
+ 10.14%   43.157      1 Template:Ambox
+  9.94%   42.338    104 Template:Calculus/map_page
+  8.85%   37.693      8 Template:Subjects/1
+-->
+
+<!-- Saved in parser cache with key enwikibooks:stable-pcache:575:|#|:idhash:canonical and timestamp 20260101161512 and revision id 4443818. Rendering was triggered because: unknown
+ -->
+</div><noscript><img src="https://en.wikibooks.org/wiki/Special:CentralAutoLogin/start?useformat=desktop&amp;type=1x1&amp;usesul3=1" alt="" width="1" height="1" style="border: none; position: absolute;"></noscript>
+<div class="printfooter" data-nosnippet="">Retrieved from "<a dir="ltr" href="https://en.wikibooks.org/w/index.php?title=Calculus&amp;oldid=4443818">https://en.wikibooks.org/w/index.php?title=Calculus&amp;oldid=4443818</a>"</div></div>
+					<div id="catlinks" class="catlinks" data-mw-interface=""><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a href="/wiki/Special:Categories" title="Special:Categories">Categories</a>: <ul><li><a href="/wiki/Category:Book:Calculus" title="Category:Book:Calculus">Book:Calculus</a></li><li><a href="/wiki/Category:Shelf:Calculus" title="Category:Shelf:Calculus">Shelf:Calculus</a></li><li><a href="/wiki/Category:Shelf:K-12_mathematics" title="Category:Shelf:K-12 mathematics">Shelf:K-12 mathematics</a></li><li><a href="/wiki/Category:Shelf:University_level_mathematics_books" title="Category:Shelf:University level mathematics books">Shelf:University level mathematics books</a></li></ul></div><div id="mw-hidden-catlinks" class="mw-hidden-catlinks mw-hidden-cats-hidden">Hidden categories: <ul><li><a href="/wiki/Category:Books_to_be_merged" title="Category:Books to be merged">Books to be merged</a></li><li><a href="/wiki/Category:Books_with_print_version" title="Category:Books with print version">Books with print version</a></li><li><a href="/wiki/Category:Books_with_PDF_version" title="Category:Books with PDF version">Books with PDF version</a></li><li><a href="/wiki/Category:Alphabetical/C" title="Category:Alphabetical/C">Alphabetical/C</a></li><li><a href="/wiki/Category:Subject:Calculus" title="Category:Subject:Calculus">Subject:Calculus</a></li><li><a href="/wiki/Category:Books_with_book_name_as_subject" title="Category:Books with book name as subject">Books with book name as subject</a></li><li><a href="/wiki/Category:Subject:Calculus/all_books" title="Category:Subject:Calculus/all books">Subject:Calculus/all books</a></li><li><a href="/wiki/Category:Subject:Pure_mathematics/all_books" title="Category:Subject:Pure mathematics/all books">Subject:Pure mathematics/all books</a></li><li><a href="/wiki/Category:Subject:Mathematics/all_books" title="Category:Subject:Mathematics/all books">Subject:Mathematics/all books</a></li><li><a href="/wiki/Category:Subject:Books_by_subject/all_books" title="Category:Subject:Books by subject/all books">Subject:Books by subject/all books</a></li><li><a href="/wiki/Category:Subject:K-12_mathematics" title="Category:Subject:K-12 mathematics">Subject:K-12 mathematics</a></li><li><a href="/wiki/Category:Subject:K-12_mathematics/all_books" title="Category:Subject:K-12 mathematics/all books">Subject:K-12 mathematics/all books</a></li><li><a href="/wiki/Category:Subject:University_level_mathematics_books" title="Category:Subject:University level mathematics books">Subject:University level mathematics books</a></li><li><a href="/wiki/Category:Subject:University_level_mathematics_books/all_books" title="Category:Subject:University level mathematics books/all books">Subject:University level mathematics books/all books</a></li><li><a href="/wiki/Category:Book:Wikibooks_Stacks/Books" title="Category:Book:Wikibooks Stacks/Books">Book:Wikibooks Stacks/Books</a></li><li><a href="/wiki/Category:Shelf:Calculus/all_books" title="Category:Shelf:Calculus/all books">Shelf:Calculus/all books</a></li><li><a href="/wiki/Category:Department:Mathematics/all_books" title="Category:Department:Mathematics/all books">Department:Mathematics/all books</a></li><li><a href="/wiki/Category:Shelf:Pure_mathematics/all_books" title="Category:Shelf:Pure mathematics/all books">Shelf:Pure mathematics/all books</a></li><li><a href="/wiki/Category:Shelf:K-12_mathematics/all_books" title="Category:Shelf:K-12 mathematics/all books">Shelf:K-12 mathematics/all books</a></li><li><a href="/wiki/Category:Shelf:University_level_mathematics_books/all_books" title="Category:Shelf:University level mathematics books/all books">Shelf:University level mathematics books/all books</a></li><li><a href="/wiki/Category:Subject:Mathematical_analysis" title="Category:Subject:Mathematical analysis">Subject:Mathematical analysis</a></li><li><a href="/wiki/Category:Subject:Mathematical_analysis/all_books" title="Category:Subject:Mathematical analysis/all books">Subject:Mathematical analysis/all books</a></li><li><a href="/wiki/Category:Books_nearing_completion" title="Category:Books nearing completion">Books nearing completion</a></li><li><a href="/wiki/Category:Books_by_completion_status/all_books" title="Category:Books by completion status/all books">Books by completion status/all books</a></li></ul></div></div>
+				</div>
+			</main>
+			
+		</div>
+		<div class="mw-footer-container">
+			
+<footer id="footer" class="mw-footer" >
+	<ul id="footer-info">
+	<li id="footer-info-lastmod"> This page was last edited on 5 November 2024, at 22:00.</li>
+	<li id="footer-info-copyright">Text is available under the <a rel="nofollow" class="external text" href="//creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike License</a>; additional terms may apply. By using this site, you agree to the <a class="external text" href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use">Terms of Use</a> and <a class="external text" href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy">Privacy Policy.</a></li>
+</ul>
+
+	<ul id="footer-places">
+	<li id="footer-places-privacy"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy">Privacy policy</a></li>
+	<li id="footer-places-about"><a href="/wiki/Wikibooks:Welcome">About Wikibooks</a></li>
+	<li id="footer-places-disclaimers"><a href="/wiki/Wikibooks:General_disclaimer">Disclaimers</a></li>
+	<li id="footer-places-wm-codeofconduct"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct">Code of Conduct</a></li>
+	<li id="footer-places-developers"><a href="https://developer.wikimedia.org">Developers</a></li>
+	<li id="footer-places-statslink"><a href="https://stats.wikimedia.org/#/en.wikibooks.org">Statistics</a></li>
+	<li id="footer-places-cookiestatement"><a href="https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement">Cookie statement</a></li>
+	<li id="footer-places-mobileview"><a href="//en.wikibooks.org/w/index.php?title=Calculus&amp;mobileaction=toggle_view_mobile" class="noprint stopMobileRedirectToggle">Mobile view</a></li>
+</ul>
+
+	<ul id="footer-icons" class="noprint">
+	<li id="footer-copyrightico"><a href="https://www.wikimedia.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="/static/images/footer/wikimedia-button.svg" width="84" height="29"><img src="/static/images/footer/wikimedia.svg" width="25" height="25" alt="Wikimedia Foundation" lang="en" loading="lazy"></picture></a></li>
+	<li id="footer-poweredbyico"><a href="https://www.mediawiki.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="/w/resources/assets/poweredby_mediawiki.svg" width="88" height="31"><img src="/w/resources/assets/mediawiki_compact.svg" alt="Powered by MediaWiki" lang="en" width="25" height="25" loading="lazy"></picture></a></li>
+</ul>
+
+</footer>
+
+		</div>
+	</div> 
+</div> 
+<div class="vector-header-container vector-sticky-header-container no-font-mode-scale">
+	<div id="vector-sticky-header" class="vector-sticky-header">
+		<div class="vector-sticky-header-start">
+			<div class="vector-sticky-header-icon-start vector-button-flush-left vector-button-flush-right" aria-hidden="true">
+				<button class="cdx-button cdx-button--weight-quiet cdx-button--icon-only vector-sticky-header-search-toggle" tabindex="-1" data-event-name="ui.vector-sticky-search-form.icon"><span class="vector-icon mw-ui-icon-search mw-ui-icon-wikimedia-search"></span>
+
+<span>Search</span>
+			</button>
+		</div>
+			
+		<div role="search" class="vector-search-box-vue  vector-search-box-show-thumbnail vector-search-box">
+			<div class="vector-typeahead-search-container">
+				<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail">
+					<form action="/w/index.php" id="vector-sticky-search-form" class="cdx-search-input cdx-search-input--has-end-button">
+						<div  class="cdx-search-input__input-wrapper"  data-search-loc="header-moved">
+							<div class="cdx-text-input cdx-text-input--has-start-icon">
+								<input
+									class="cdx-text-input__input mw-searchInput" autocomplete="off"
+									
+									type="search" name="search" placeholder="Search Wikibooks">
+								<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+							</div>
+							<input type="hidden" name="title" value="Special:Search">
+						</div>
+						<button class="cdx-button cdx-search-input__end-button">Search</button>
+					</form>
+				</div>
+			</div>
+		</div>
+		<div class="vector-sticky-header-context-bar">
+				<div class="vector-sticky-header-context-bar-primary" aria-hidden="true" ><span class="mw-page-title-main">Calculus</span></div>
+			</div>
+		</div>
+		<div class="vector-sticky-header-end" aria-hidden="true">
+			<div class="vector-sticky-header-icons">
+				<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-talk-sticky-header" tabindex="-1" data-event-name="talk-sticky-header"><span class="vector-icon mw-ui-icon-speechBubbles mw-ui-icon-wikimedia-speechBubbles"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-subject-sticky-header" tabindex="-1" data-event-name="subject-sticky-header"><span class="vector-icon mw-ui-icon-article mw-ui-icon-wikimedia-article"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-history-sticky-header" tabindex="-1" data-event-name="history-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-history mw-ui-icon-wikimedia-wikimedia-history"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only mw-watchlink" id="ca-watchstar-sticky-header" tabindex="-1" data-event-name="watch-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-star mw-ui-icon-wikimedia-wikimedia-star"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-ve-edit-sticky-header" tabindex="-1" data-event-name="ve-edit-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-edit mw-ui-icon-wikimedia-wikimedia-edit"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-edit-sticky-header" tabindex="-1" data-event-name="wikitext-edit-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-wikiText mw-ui-icon-wikimedia-wikimedia-wikiText"></span>
+
+<span></span>
+			</a>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--icon-only" id="ca-viewsource-sticky-header" tabindex="-1" data-event-name="ve-edit-protected-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-editLock mw-ui-icon-wikimedia-wikimedia-editLock"></span>
+
+<span></span>
+			</a>
+		</div>
+			<div class="vector-sticky-header-buttons">
+				<button class="cdx-button cdx-button--weight-quiet mw-interlanguage-selector" id="p-lang-btn-sticky-header" tabindex="-1" data-event-name="ui.dropdown-p-lang-btn-sticky-header"><span class="vector-icon mw-ui-icon-wikimedia-language mw-ui-icon-wikimedia-wikimedia-language"></span>
+
+<span>9 languages</span>
+			</button>
+			<a href="#" class="cdx-button cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--weight-quiet cdx-button--action-progressive" id="ca-addsection-sticky-header" tabindex="-1" data-event-name="addsection-sticky-header"><span class="vector-icon mw-ui-icon-speechBubbleAdd-progressive mw-ui-icon-wikimedia-speechBubbleAdd-progressive"></span>
+
+<span>Add topic</span>
+			</a>
+		</div>
+			<div class="vector-sticky-header-icon-end">
+				<div class="vector-user-links">
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+<div class="mw-portlet mw-portlet-dock-bottom emptyPortlet" id="p-dock-bottom">
+	<ul>
+		
+	</ul>
+</div>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"mw-web.codfw.main-5574dd8d65-zq6gz","wgBackendResponseTime":109,"wgPageParseReport":{"limitreport":{"cputime":"0.377","walltime":"0.515","ppvisitednodes":{"value":11422,"limit":1000000},"revisionsize":{"value":1539,"limit":2097152},"postexpandincludesize":{"value":80750,"limit":2097152},"templateargumentsize":{"value":14164,"limit":2097152},"expansiondepth":{"value":30,"limit":100},"expensivefunctioncount":{"value":4,"limit":500},"unstrip-depth":{"value":0,"limit":20},"unstrip-size":{"value":7004,"limit":5000000},"entityaccesscount":{"value":0,"limit":500},"timingprofile":["100.00%  425.791      1 -total"," 41.34%  176.016      1 Template:Shelves"," 18.58%   79.098      4 Template:Subjects/leaf"," 17.96%   76.463      4 Template:Subjects/0"," 13.45%   57.280     27 Template:Evalx"," 11.63%   49.505     28 Template:Parsable"," 10.63%   45.272      1 Template:Mergefrom"," 10.14%   43.157      1 Template:Ambox","  9.94%   42.338    104 Template:Calculus/map_page","  8.85%   37.693      8 Template:Subjects/1"]},"scribunto":{"limitreport-timeusage":{"value":"0.172","limit":"10.000"},"limitreport-memusage":{"value":2361898,"limit":52428800}},"cachereport":{"origin":"mw-web.codfw.main-ff4bf79f8-fk4zw","timestamp":"20260101161512","ttl":2592000,"transientcontent":false}}});});</script>
+<script type="application/ld+json">{"@context":"https:\/\/schema.org","@type":"Article","name":"Calculus","url":"https:\/\/en.wikibooks.org\/wiki\/Calculus","sameAs":"http:\/\/www.wikidata.org\/entity\/Q149972","mainEntity":"http:\/\/www.wikidata.org\/entity\/Q149972","author":{"@type":"Organization","name":"Contributors to Wikimedia projects"},"publisher":{"@type":"Organization","name":"Wikimedia Foundation, Inc.","logo":{"@type":"ImageObject","url":"https:\/\/www.wikimedia.org\/static\/images\/wmf-hor-googpub.png"}},"datePublished":"2003-07-18T23:12:25Z","headline":"branch of mathematics that works on how things change"}</script>
+</body>
+</html>

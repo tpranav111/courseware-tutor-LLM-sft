@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/edu_tutor/__init__.py
+src/edu_tutor/config.py
+src/edu_tutor/io.py
+src/edu_tutor/logging.py
+src/edu_tutor/text.py
+src/edu_tutor.egg-info/PKG-INFO
+src/edu_tutor.egg-info/SOURCES.txt
+src/edu_tutor.egg-info/dependency_links.txt
+src/edu_tutor.egg-info/top_level.txt

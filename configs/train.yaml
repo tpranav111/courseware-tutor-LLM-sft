@@ -1,0 +1,49 @@
+project_name: courseware_tutor
+data_root: data
+artifacts_root: artifacts
+
+base_model: Qwen/Qwen2.5-0.5B-Instruct
+tokenizer_name: Qwen/Qwen2.5-0.5B-Instruct
+
+seed: 42
+max_seq_len: 1024
+
+system_prompt: |
+  You are a helpful tutor. Teach clearly, step by step, and ask clarifying questions when needed.
+  Prefer hints over direct answers if the user seems to be learning.
+
+synthetic_generation:
+  enabled: true
+  model_name: Qwen/Qwen2.5-0.5B-Instruct
+  max_new_tokens: 128
+  temperature: 0.7
+  top_p: 0.9
+  num_questions_per_chunk: 1
+
+training:
+  output_dir: artifacts/qlora_tutor
+  num_train_epochs: 1
+  per_device_train_batch_size: 1
+  gradient_accumulation_steps: 4
+  learning_rate: 2.0e-4
+  warmup_ratio: 0.03
+  weight_decay: 0.0
+  logging_steps: 10
+  save_steps: 200
+  eval_steps: 200
+  bf16: false
+  fp16: false
+  gradient_checkpointing: false
+  lora_r: 8
+  lora_alpha: 16
+  lora_dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+
+data_paths:
+  corpus_jsonl: data/corpus/corpus.jsonl
+  synthetic_qa_jsonl: data/synthetic/qa.jsonl
+  chat_dataset_jsonl: data/final/chat_dataset.jsonl

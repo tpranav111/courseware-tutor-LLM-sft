@@ -1,0 +1,86 @@
+Metadata-Version: 2.4
+Name: edu_tutor
+Version: 0.1.0
+Summary: Courseware tutoring SFT pipeline
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+
+# Courseware Tutor SFT (No-API, Local)
+
+This repo builds a production-grade supervised fine-tuning (SFT) pipeline for a
+courseware tutoring chatbot without paid API access. It focuses on:
+
+- Downloading open educational resources (OER) from the web or Hugging Face datasets.
+- Cleaning/chunking text into a course corpus.
+- Generating synthetic tutor dialogs with a local open-weight model.
+- Fine-tuning with QLoRA for low-cost training.
+
+This is designed to run on a single GPU, but it is configurable for CPU or multi-GPU.
+
+## Quickstart
+
+1) Create a virtual env and install deps
+
+```bash
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install -r requirements.txt
+pip install -e .
+```
+
+2) Configure data sources
+
+Edit `configs/sources.yaml` and add URLs or Hugging Face datasets you want to ingest.
+Defaults include Wikibooks + Wikipedia for quick testing.
+
+3) Download and prep corpus
+
+```bash
+python scripts/download_sources.py --config configs/sources.yaml
+python scripts/prepare_corpus.py --config configs/sources.yaml
+```
+
+4) Generate synthetic tutor dialogs
+
+```bash
+python scripts/generate_qa.py --config configs/train.yaml
+python scripts/build_chat_dataset.py --config configs/train.yaml
+```
+
+5) Train with QLoRA
+
+```bash
+python scripts/train_sft.py --config configs/train.yaml
+```
+
+You will need internet access for the first download of datasets and model weights.
+
+## Notes on data licensing
+
+Use only sources you have rights to train on. The pipeline supports:
+- Open URLs (PDF/HTML/TXT) you specify.
+- Public Hugging Face datasets (with their licenses).
+
+Always review the license of each source before training.
+
+## Project layout
+
+- `configs/`: data sources and training configs.
+- `scripts/`: CLI entry points.
+- `src/edu_tutor/`: shared library code.
+- `data/`: downloaded and processed data (gitignored).
+- `artifacts/`: trained adapters and metrics (gitignored).
+
+## Recommended base models
+
+Open-weight instruct models perform best for tutoring style:
+- Mistral 7B Instruct
+- Qwen2.5 7B Instruct
+- Llama 3.1 8B Instruct
+
+Start small (7-8B) and scale up only if needed.
+
+## Security and privacy
+
+If you have private course material, do not upload it to third parties.
+This pipeline is local-first and can run offline once data is downloaded.

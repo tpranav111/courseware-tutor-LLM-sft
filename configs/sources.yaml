@@ -1,0 +1,29 @@
+data_root: data
+
+sources:
+  # Example HTML source (replace with your courseware URLs).
+  - name: wikibooks_calculus
+    type: url
+    url: https://en.wikibooks.org/wiki/Calculus
+    format: html
+
+  - name: wikibooks_linear_algebra
+    type: url
+    url: https://en.wikibooks.org/wiki/Linear_Algebra
+    format: html
+
+  # Example HF dataset (replace with your preferred educational datasets).
+  - name: wikipedia_en
+    type: hf_dataset
+    hf_id: wikipedia
+    hf_config: 20220301.en
+    split: train
+    text_field: text
+    max_rows: 20000
+    streaming: true
+    trust_remote_code: true
+
+corpus:
+  min_chars: 200
+  max_chars: 3000
+  overlap: 200
